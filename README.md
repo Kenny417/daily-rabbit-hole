@@ -10,3 +10,4 @@ Surprising stories behind overlooked science, history, technology, geography, ar
 - 2026-11-19 — [A Species of One: How Wood's Cycad Came to Survive Only as Copies of a Single Male](posts/2026/11/2026-11-19-woods-cycad-single-male.md)
 - 2026-11-20 — [Do Not Build Below This Point: The Tsunami Stones of Japan's Sanriku Coast](posts/2026/11/2026-11-20-aneyoshi-tsunami-stone.md)
 - 2026-11-21 — [The Fern in the Bottle: How a Physician's Failed Garden Rearranged the World's Plants](posts/2026/11/2026-11-21-wardian-case-bottled-fern.md)
+- 2026-11-22 — [A Red That Went Wrong: The Accidental Blue Behind Hokusai's Wave and a Modern Antidote](posts/2026/11/2026-11-22-prussian-blue-accidental-pigment.md)

@@ -34,5 +34,14 @@
     "path": "posts/2026/11/2026-11-21-wardian-case-bottled-fern.md",
     "tags": ["botany", "history-of-technology", "empire", "invasive-species"],
     "category": "nature"
+  },
+  {
+    "date": "2026-11-22",
+    "slug": "prussian-blue-accidental-pigment",
+    "title": "A Red That Went Wrong: The Accidental Blue Behind Hokusai's Wave and a Modern Antidote",
+    "topic": "Prussian blue: accidental Berlin discovery c.1706, spread, cyanide naming, and Radiogardase approval",
+    "path": "posts/2026/11/2026-11-22-prussian-blue-accidental-pigment.md",
+    "tags": ["chemistry", "art-history", "pigments", "history-of-science"],
+    "category": "science"
   }
 ]
