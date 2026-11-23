@@ -43,5 +43,14 @@
     "path": "posts/2026/11/2026-11-22-prussian-blue-accidental-pigment.md",
     "tags": ["chemistry", "art-history", "pigments", "history-of-science"],
     "category": "science"
+  },
+  {
+    "date": "2026-11-23",
+    "slug": "mpemba-ice-cream-question",
+    "title": "Mpemba's Ice Cream: A Schoolboy's Question Physics Still Argues About",
+    "topic": "The Mpemba effect: Mpemba and Osborne 1969, Burridge-Linden doubts, Kumar-Bechhoefer colloid result",
+    "path": "posts/2026/11/2026-11-23-mpemba-ice-cream-question.md",
+    "tags": ["physics", "thermodynamics", "history-of-science", "tanzania"],
+    "category": "science"
   }
 ]
