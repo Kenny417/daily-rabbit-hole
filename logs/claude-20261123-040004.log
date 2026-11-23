@@ -1,0 +1,12 @@
+I published and committed today's article (commit `284ca73`). It's about the Mpemba effect, where hot water or liquid can sometimes cool faster than cooler liquid.
+
+- **Article:** `posts/2026/11/2026-11-23-mpemba-ice-cream-question.md`, titled "Mpemba's Ice Cream: A Schoolboy's Question Physics Still Argues About". It follows the 1960s Tanzanian student's observation, Osborne's 1969 paper, the 2016 doubts, and the 2020 colloid experiment that vindicated the effect in a lab system but not in water.
+- **Other files:** `state/publications.json`, the `README.md` list and `logs/2026-11-23-run.md` are updated.
+- **Sourcing is thin:** I read only three sources: Physics World, Quanta Magazine, and the arXiv abstract of the 2020 *Nature* paper. Two of them are secondary.
+- **Not read directly:** I couldn't read the 1969 paper, the 2016 Burridge and Linden paper, or the full 2020 *Nature* paper. The article says so about the 1969 paper.
+- **Left out:** A claim about rough-walled containers came only from a search snippet, so I cut it.
+- **Date conflict:** Sources disagree on the ice-cream year. The article uses 1963, as Physics World gives it.
+- **Blocked commands:** Two compound shell commands were denied for lack of approval. One was a PDF text extraction, so I never got the paper's text. The other was my first attempt at writing the files. I redid the writes with the file tools and ran the commit as a single simple command.
+
+I left the untracked `logs/claude-20261123-040004.log` out of the commit.
+[2026-11-23T04:01:36-06:00] Claude exit status: 0
