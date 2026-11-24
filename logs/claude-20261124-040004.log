@@ -1,0 +1,10 @@
+I published one article, "The Lake That Breathed Out: Cameroon's Killer Lakes and the Pipes That Defuse Them", and committed it as `73fee70`. It's about the 1984 Lake Monoun and 1986 Lake Nyos gas releases in Cameroon and the self-powered pipes that now drain the gas.
+
+- **Article:** `posts/2026/11/2026-11-24-lake-nyos-degassing-pipe.md`, about 1,050 words.
+- **Index and README:** I added the entry to `state/publications.json` and to the end of the README Articles list.
+- **Log:** `logs/2026-11-24-run.md` records the research and the uncertainties below.
+- **Sources:** I read four secondary sources: the EGU GeoLog blog, a Scientific American blog post, Earth magazine and Mental Floss. I read no primary paper. Britannica returned a 403 and USGS a 404, and the 1987 Kling et al. paper in *Science* is cited only as Earth magazine reports it. The article says so, and the log notes it as the main caveat.
+- **Source conflicts:** The sources disagree on how much gas was released and on the early degassing dates. The article states both disagreements. The cause of the 1986 release is also unsettled.
+- **Blocked command:** One combined shell command was denied by the permission system, so I redid those edits with the file tools.
+- **Not committed:** I didn't commit the untracked `logs/claude-20261124-040004.log`, which was already there.
+[2026-11-24T04:01:40-06:00] Claude exit status: 0
