@@ -52,5 +52,14 @@
     "path": "posts/2026/11/2026-11-23-mpemba-ice-cream-question.md",
     "tags": ["physics", "thermodynamics", "history-of-science", "tanzania"],
     "category": "science"
+  },
+  {
+    "date": "2026-11-24",
+    "slug": "lake-nyos-degassing-pipe",
+    "title": "The Lake That Breathed Out: Cameroon's Killer Lakes and the Pipes That Defuse Them",
+    "topic": "Lake Nyos and Lake Monoun limnic eruptions (1986, 1984), CO2 stratification, self-powered degassing pipes, Lake Kivu risk",
+    "path": "posts/2026/11/2026-11-24-lake-nyos-degassing-pipe.md",
+    "tags": ["geology", "limnology", "cameroon", "disaster-engineering"],
+    "category": "geography"
   }
 ]

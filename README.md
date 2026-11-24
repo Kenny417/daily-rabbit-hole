@@ -12,3 +12,4 @@ Surprising stories behind overlooked science, history, technology, geography, ar
 - 2026-11-21 — [The Fern in the Bottle: How a Physician's Failed Garden Rearranged the World's Plants](posts/2026/11/2026-11-21-wardian-case-bottled-fern.md)
 - 2026-11-22 — [A Red That Went Wrong: The Accidental Blue Behind Hokusai's Wave and a Modern Antidote](posts/2026/11/2026-11-22-prussian-blue-accidental-pigment.md)
 - 2026-11-23 — [Mpemba's Ice Cream: A Schoolboy's Question Physics Still Argues About](posts/2026/11/2026-11-23-mpemba-ice-cream-question.md)
+- 2026-11-24 — [The Lake That Breathed Out: Cameroon's Killer Lakes and the Pipes That Defuse Them](posts/2026/11/2026-11-24-lake-nyos-degassing-pipe.md)
