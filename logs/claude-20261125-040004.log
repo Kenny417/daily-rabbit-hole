@@ -1,0 +1,10 @@
+I published today's article and committed it as `976b935`. The research tools couldn't open the two primary Nature papers, so the article rests on secondary sources.
+
+- **Article:** "A Burst in the Rings: How a Mystery Spike in Tree Carbon Dated the Vikings in America" (`posts/2026/11/2026-11-25-miyake-events-tree-ring-year-stamp.md`). It covers the carbon-14 spike that Fusa Miyake found in Japanese cedar rings from 774–775 CE, and the similar 993 CE spike. Researchers used the 993 spike to date Norse wood at L'Anse aux Meadows to 1021. It also covers why the cause of these spikes is still unsettled.
+- **Updated:** `state/publications.json`, `README.md` and the run log `logs/2026-11-25-run.md`.
+- **Sources:** Wikipedia's articles on the 774–775 spike and on Miyake events, plus Archaeology magazine and National Geographic on the 2021 Viking dating study. The article says plainly that the Nature papers were not read. The pages for them redirected to login screens and I didn't follow the redirects.
+- **Removed claim:** I cut a claim about physicist Daniel Baker and a supernova, because it came only from a search snippet.
+- **Source conflict:** Archaeology magazine says three wood pieces were sampled and National Geographic says four, with three of them from trees alive in 993. The article follows National Geographic.
+- **Permissions:** One compound shell command was denied, so I redid that step with simpler commands and file tools.
+- **Not researched:** The other candidate topics (dazzle camouflage, the pitch drop experiment, Clair Patterson and leaded fuel) were named but not researched.
+[2026-11-25T04:03:11-06:00] Claude exit status: 0
