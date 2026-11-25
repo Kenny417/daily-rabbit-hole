@@ -61,5 +61,14 @@
     "path": "posts/2026/11/2026-11-24-lake-nyos-degassing-pipe.md",
     "tags": ["geology", "limnology", "cameroon", "disaster-engineering"],
     "category": "geography"
+  },
+  {
+    "date": "2026-11-25",
+    "slug": "miyake-events-tree-ring-year-stamp",
+    "title": "A Burst in the Rings: How a Mystery Spike in Tree Carbon Dated the Vikings in America",
+    "topic": "Miyake events: 774-775 CE carbon-14 spike, 993 CE twin, unresolved cause, and dating of Norse wood at L'Anse aux Meadows to 1021",
+    "path": "posts/2026/11/2026-11-25-miyake-events-tree-ring-year-stamp.md",
+    "tags": ["physics", "dendrochronology", "radiocarbon", "archaeology"],
+    "category": "science"
   }
 ]
