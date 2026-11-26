@@ -14,3 +14,4 @@ Surprising stories behind overlooked science, history, technology, geography, ar
 - 2026-11-23 — [Mpemba's Ice Cream: A Schoolboy's Question Physics Still Argues About](posts/2026/11/2026-11-23-mpemba-ice-cream-question.md)
 - 2026-11-24 — [The Lake That Breathed Out: Cameroon's Killer Lakes and the Pipes That Defuse Them](posts/2026/11/2026-11-24-lake-nyos-degassing-pipe.md)
 - 2026-11-25 — [A Burst in the Rings: How a Mystery Spike in Tree Carbon Dated the Vikings in America](posts/2026/11/2026-11-25-miyake-events-tree-ring-year-stamp.md)
+- 2026-11-26 — [The Worm That May Not Have Dug the Tunnel: Brunel, the Shipworm, and a Tidy Origin Story](posts/2026/11/2026-11-26-shipworm-brunel-shield-legend.md)

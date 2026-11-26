@@ -70,5 +70,14 @@
     "path": "posts/2026/11/2026-11-25-miyake-events-tree-ring-year-stamp.md",
     "tags": ["physics", "dendrochronology", "radiocarbon", "archaeology"],
     "category": "science"
+  },
+  {
+    "date": "2026-11-26",
+    "slug": "shipworm-brunel-shield-legend",
+    "title": "The Worm That May Not Have Dug the Tunnel: Brunel, the Shipworm, and a Tidy Origin Story",
+    "topic": "Brunel's tunnelling shield and the shipworm (Teredo navalis) inspiration legend; earliest traced source Wood 1876",
+    "path": "posts/2026/11/2026-11-26-shipworm-brunel-shield-legend.md",
+    "tags": ["engineering", "history-of-technology", "marine-biology", "myth-checking"],
+    "category": "technology"
   }
 ]

@@ -1,0 +1,14 @@
+I wrote and saved today's article, but I couldn't commit it. The `git add` and `git commit` command was denied because this session has no way to approve permission prompts. I'm not retrying it.
+
+**Article:** `posts/2026/11/2026-11-26-shipworm-brunel-shield-legend.md`, "The Worm That May Not Have Dug the Tunnel: Brunel, the Shipworm, and a Tidy Origin Story". It looks at the popular claim that the shipworm *Teredo navalis* inspired Marc Brunel's Thames Tunnel shield. It says the earliest source I could trace for the claim is J. G. Wood's 1876 book, 58 years after the 1818 patent.
+
+**Updated:** `state/publications.json`, the `README.md` Articles list and the run log `logs/2026-11-26-run.md`. I didn't validate the JSON, because that check was part of the denied command.
+
+**Research limits:**
+- Several sources failed to load: the Project Gutenberg biography of Isambard Brunel returned a 503 error, Smithsonian a 403, and the IET page a certificate error.
+- I couldn't read the 1818 patent, Beamish's 1862 biography or Wood's book directly.
+- All five cited sources are secondary summaries (Wikipedia, the Brunel Museum, and a Conchological Society article by S. Peter Dance), so the article doesn't claim the legend is false. It says the sources I reached don't document it.
+- I removed two draft claims I couldn't back with pages I'd visited.
+
+To finish, someone needs to run `git add posts state README.md logs/2026-11-26-run.md` and commit.
+[2026-11-26T04:01:56-06:00] Claude exit status: 0
