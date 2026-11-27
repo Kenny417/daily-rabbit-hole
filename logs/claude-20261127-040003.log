@@ -1,0 +1,22 @@
+I wrote and saved today's article, but I couldn't commit it. The sandbox denied every compound shell command. That includes `git add && git commit`, so the work is still uncommitted.
+
+**Article:** "The Blue That Glows in the Dark You Can't See: Egyptian Blue's Second Life", saved at `posts/2026/11/2026-11-27-egyptian-blue-invisible-glow.md`. It covers:
+- Vitruvius's Roman recipe for the pigment, and how the method was lost after the Roman era.
+- The pigment's near-infrared glow, which is now used to find it on artefacts.
+- A 2016 test of the pigment as a fingerprint powder.
+
+**Updated alongside it:**
+- `state/publications.json` has the new record.
+- `README.md` has the new entry at the end of the Articles list.
+- The run log is `logs/2026-11-27-run-egyptian-blue.md`.
+
+**Stray file:** `state/publications.json.tmp` is left over because the rename was denied. It duplicates the real state file and should be deleted.
+
+**To finish:** delete the `.tmp` file, then stage `posts/`, `state/`, `README.md` and the new log. Commit them with the Claude Sonnet 5.5 co-author line.
+
+**Sourcing is thinner than I'd like:**
+- The article cites four sources. One is Wikipedia, used as a secondary summary, and one is a trade article from an instrument maker.
+- Several better sources returned 403 errors or bot walls, including the original 2009 paper, so I left them out. I also dropped two claims that came only from search snippets.
+- The page I leaned on gives two conflicting earliest dates for the pigment (about 3250 BC and about 2500 BCE). The article flags this as unsettled.
+- The emission peak is reported as 920 nm in one source and 910 nm in another. The article gives both.
+[2026-11-27T04:02:24-06:00] Claude exit status: 0
