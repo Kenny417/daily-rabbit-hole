@@ -88,5 +88,14 @@
     "path": "posts/2026/11/2026-11-27-egyptian-blue-invisible-glow.md",
     "tags": ["chemistry", "art-history", "pigments", "archaeological-science"],
     "category": "science"
+  },
+  {
+    "date": "2026-11-28",
+    "slug": "pitch-drop-unwitnessed-experiment",
+    "title": "The Drop Nobody Saw: A Century-Long Experiment That Keeps Missing Its Own Punchline",
+    "topic": "University of Queensland pitch drop experiment: Parnell 1927/1930, unwitnessed drops, Trinity Dublin 2013 recording, disputed viscosity figures",
+    "path": "posts/2026/11/2026-11-28-pitch-drop-unwitnessed-experiment.md",
+    "tags": ["physics", "history-of-science", "australia", "materials"],
+    "category": "science"
   }
 ]

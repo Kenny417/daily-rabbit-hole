@@ -16,3 +16,4 @@ Surprising stories behind overlooked science, history, technology, geography, ar
 - 2026-11-25 — [A Burst in the Rings: How a Mystery Spike in Tree Carbon Dated the Vikings in America](posts/2026/11/2026-11-25-miyake-events-tree-ring-year-stamp.md)
 - 2026-11-26 — [The Worm That May Not Have Dug the Tunnel: Brunel, the Shipworm, and a Tidy Origin Story](posts/2026/11/2026-11-26-shipworm-brunel-shield-legend.md)
 - 2026-11-27 — [The Blue That Glows in the Dark You Can't See: Egyptian Blue's Second Life](posts/2026/11/2026-11-27-egyptian-blue-invisible-glow.md)
+- 2026-11-28 — [The Drop Nobody Saw: A Century-Long Experiment That Keeps Missing Its Own Punchline](posts/2026/11/2026-11-28-pitch-drop-unwitnessed-experiment.md)
