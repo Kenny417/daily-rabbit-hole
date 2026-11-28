@@ -1,0 +1,12 @@
+I published one article today and committed it as `f55e0c1`.
+
+- **Article:** "The Drop Nobody Saw: A Century-Long Experiment That Keeps Missing Its Own Punchline." It's about the University of Queensland pitch drop experiment, and it runs about 1,090 words with four cited sources. Its subjects are Parnell's 1927 setup, the drops no one has watched fall, Trinity College Dublin's 2013 recording, and the conflicting viscosity figures.
+- **Path:** `posts/2026/11/2026-11-28-pitch-drop-unwitnessed-experiment.md`
+- **Records updated:** `state/publications.json`, the `README.md` Articles list, and a run log at `logs/2026-11-28-run.md`.
+- **Source gaps:**
+  - The 1984 Edgeworth–Dalton–Parnell paper was unreadable as a PDF, and the Nature and BBC pages couldn't be fetched. None of them is cited.
+  - The 1988 anecdote and Mainstone's death rest on Wikipedia and search summaries, so they are secondary.
+  - The viscosity figures (100 to 250 billion times water, and 30 billion for the tenth drop) disagree, and so do the dates for when air conditioning arrived. The article shows both as disagreements.
+- **Process:** One scripted state-update command was denied by the permission system. I redid the edits with the Edit tool, and that denial is noted in the run log.
+- **Left uncommitted:** `logs/claude-20261128-040003.log` was already untracked when I started, and I didn't commit it.
+[2026-11-28T04:01:50-06:00] Claude exit status: 0
