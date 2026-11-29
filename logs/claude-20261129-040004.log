@@ -1,0 +1,20 @@
+I didn't publish today's article. The one Bash command that would have saved it was denied. This session has no way to approve permission prompts, so the denial applies to every later command that needs approval, and I stopped rather than retry it.
+
+That command was a single compound step. It would have written the article, updated `state/publications.json`, appended the line to `README.md`, written the run log and made the git commit. It didn't run, so nothing was created or changed on disk. The only untracked file is the pre-existing `logs/claude-20261129-040004.log`.
+
+**What I did get done:**
+- **Checks:** Today is 2026-11-29. No article had been published yet today, and the index and README match the 11 existing posts.
+- **Topic:** I chose dazzle camouflage on WWI ships, which no earlier post covers. The angle is that the 1918 Admiralty loss data was inconclusive and a 2011 Bristol study found only a narrow speed-perception effect.
+- **Sources I read:** Wikipedia's "Dazzle camouflage", CIMSEC, the University of Bristol release, the PMC copy of the 2011 PLoS ONE paper and Art History Unstuffed. The Northern Mariner and Smithsonian pages were blocked, so I didn't use them.
+
+**Why I'm not working around the denial:** I reread the draft before it was saved, and some lines aren't supported by what I read:
+- The claim that a few degrees of heading error means a miss.
+- The remark that larger ships are more likely to survive a hit.
+- The morale speculation in the closing paragraph.
+- The "social standing" explanation for Kerr's loss, which only a source I couldn't open supports.
+- Source [3], which repeats the CIMSEC article as a separate entry.
+
+Saving it as written would break the rule against unsupported claims. It also needs the one-line citation fix.
+
+**To finish:** Rerun with Bash writes and `git commit` allowed. The draft needs those lines removed or qualified before it's saved. The same topic and research would work again.
+[2026-11-29T04:01:43-06:00] Claude exit status: 0
