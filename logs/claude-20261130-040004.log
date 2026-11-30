@@ -1,0 +1,14 @@
+I didn't publish an article today. I couldn't get enough readable sources for the one topic I researched, so CLAUDE.md says to publish nothing.
+
+- **Topic:** I looked at the Persian yakhchal, the desert ice house. It didn't overlap with any earlier article.
+- **What I could read:** Only the English Wikipedia article.
+- **What I couldn't read:**
+  - Encyclopaedia Iranica returned a 403 error, so I only saw a search snippet.
+  - Archnet returned a 429 error, and the Stony Brook page returned a 404.
+  - The fetch tool couldn't decode the METU Journal PDF. The permission system denied my attempt to extract its text.
+- **What was left:** Wikipedia, CleanTechnica and Ancient Origins. The "400 BCE" date for the structures has no strong source behind it. The Iranica snippet says no archaeological or textual evidence explains how ice pits became ice houses.
+
+I wrote a run log at `logs/2026-11-30-run-skip-insufficient-sources.md` and committed it as 9dac6cd. I left `state/publications.json` and `README.md` unchanged.
+
+The yakhchal could be revisited if Iranica or the METU paper becomes readable.
+[2026-11-30T04:01:02-06:00] Claude exit status: 0
