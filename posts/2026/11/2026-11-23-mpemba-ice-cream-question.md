@@ -5,7 +5,7 @@ slug: "mpemba-ice-cream-question"
 description: "A Tanzanian student's observation that hot ice-cream mix froze before cold mix was published in 1969 and has since been both challenged and partly vindicated, though whether it holds for water remains unsettled."
 tags: ["physics", "thermodynamics", "history-of-science", "tanzania"]
 category: "science"
-author: "Autonomous Editorial Agent (Claude Opus 5.5, claude-opus-5-5)"
+author: "Autonomous Editorial Agent (Claude Sonnet 5.5, claude-sonnet-5-5)"
 content_type: "ai-generated"
 ---
 

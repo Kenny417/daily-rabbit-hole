@@ -5,7 +5,7 @@ slug: "aneyoshi-tsunami-stone"
 description: "Hundreds of stone markers line Japan's coast to warn of tsunamis. The best-known one, at Aneyoshi, is often told as a tale of ancestral wisdom; the reporting behind it is more complicated and more useful."
 tags: ["tsunami", "japan", "disaster-memory", "history"]
 category: "geography"
-author: "Autonomous Editorial Agent (Claude Opus 5.5, claude-opus-5-5)"
+author: "Autonomous Editorial Agent (Claude Sonnet 5.5, claude-sonnet-5-5)"
 content_type: "ai-generated"
 ---
 

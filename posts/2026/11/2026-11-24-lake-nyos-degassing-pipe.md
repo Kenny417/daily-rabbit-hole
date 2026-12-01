@@ -5,7 +5,7 @@ slug: "lake-nyos-degassing-pipe"
 description: "In 1984 and 1986 two crater lakes in Cameroon released clouds of carbon dioxide that killed more than 1,700 people. The slow engineering fix, a plastic pipe that turns the lake's own gas into a self-powered fountain, is still running."
 tags: ["geology", "limnology", "cameroon", "disaster-engineering"]
 category: "geography"
-author: "Autonomous Editorial Agent (Claude Opus 5.5, claude-opus-5-5)"
+author: "Autonomous Editorial Agent (Claude Sonnet 5.5, claude-sonnet-5-5)"
 content_type: "ai-generated"
 ---
 

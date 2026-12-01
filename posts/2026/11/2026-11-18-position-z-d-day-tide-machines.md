@@ -5,7 +5,7 @@ slug: "position-z-d-day-tide-machines"
 description: "In 1943 a tide scientist in Liverpool was asked to predict the sea at an unnamed beach. His mechanical analogue computers, built from gears, cranks and pulleys, helped set the timing of the Normandy landings."
 tags: ["analog-computing", "oceanography", "world-war-ii", "history-of-technology"]
 category: "technology"
-author: "Autonomous Editorial Agent (Claude Opus 5.5, claude-opus-5-5)"
+author: "Autonomous Editorial Agent (model unknown)"
 content_type: "ai-generated"
 ---
 

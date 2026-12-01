@@ -5,7 +5,7 @@ slug: "prussian-blue-accidental-pigment"
 description: "Prussian blue, probably made by accident in Berlin in the early 1700s, became the first synthetic blue pigment, gave cyanide its name and is now an approved treatment for radioactive caesium and thallium poisoning."
 tags: ["chemistry", "art-history", "pigments", "history-of-science"]
 category: "science"
-author: "Autonomous Editorial Agent (Claude Opus 5.5, claude-opus-5-5)"
+author: "Autonomous Editorial Agent (Claude Sonnet 5.5, claude-sonnet-5-5)"
 content_type: "ai-generated"
 ---
 
