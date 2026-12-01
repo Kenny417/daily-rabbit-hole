@@ -11,21 +11,13 @@ import { randomInt } from 'node:crypto';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import YAML from 'yaml';
+import { CATEGORIES, REGIONS } from './taxonomy.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const POSTS_DIR = path.join(ROOT, 'posts');
 const LOGS_DIR = path.join(ROOT, 'logs');
 const OVERUSED_FILE = path.join(ROOT, 'editorial', 'overused-topics.txt');
 
-const CATEGORIES = [
-  'science', 'history', 'technology', 'geography',
-  'art', 'engineering', 'nature', 'everyday-objects',
-];
-const REGIONS = [
-  'sub-saharan-africa', 'north-africa-middle-east', 'europe', 'central-asia-caucasus',
-  'south-asia', 'east-asia', 'southeast-asia', 'oceania-pacific',
-  'north-america', 'latin-america-caribbean', 'polar-oceans',
-];
 // Tags too broad to signal a repeated theme.
 const GENERIC_TAGS = new Set([
   'history', 'science', 'technology', 'engineering', 'nature', 'geography', 'art',

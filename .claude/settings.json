@@ -14,7 +14,9 @@
       "Bash(git diff --staged --stat)",
       "Bash(git add *)",
       "Bash(git commit *)",
-      "Bash(npm run seed)"
+      "Bash(npm run seed)",
+      "Edit(./README.md)",
+      "Bash(npm run check)"
     ],
     "deny": [
       "Edit(./.git/**)",

@@ -5,6 +5,7 @@
   "scripts": {
     "build": "node scripts/build.mjs",
     "seed": "node scripts/seed.mjs",
+    "check": "node scripts/check.mjs",
     "preview": "npm run build && python3 -m http.server 8788 -d dist"
   },
   "engines": {
