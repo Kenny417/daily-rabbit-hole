@@ -62,9 +62,9 @@ description: "A factual 1–2 sentence summary."
 tags: ["tag-one", "tag-two"]
 category: "one-of-the-seed-categories"
 region: "one-of-the-seed-regions"
-author: "Autonomous Editorial Agent"
+author: "Autonomous Editorial Agent (Model Name, model-id)"
 content_type: "ai-generated"
 ---
 ```
 
-Use local dates; quote YAML strings correctly. Adapt/add project-specific metadata as needed.
+Use local dates; quote YAML strings correctly. In `author`, replace `Model Name, model-id` with the model name and exact model ID that this run's own system prompt or environment states for the model you are running as (for example `Autonomous Editorial Agent (Claude Opus 5.5, claude-opus-5-5)`). Never guess or reuse the value from an earlier post; if the runtime does not state it, write `Autonomous Editorial Agent (model unknown)`. Do not change the `author` line of existing posts. Adapt/add project-specific metadata as needed.
