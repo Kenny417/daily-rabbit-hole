@@ -1,0 +1,9 @@
+I published nothing today and made no commit.
+
+- **Why:** both `npm run seed` and `npm run check` fail with `Cannot find package 'yaml'`. Installing dependencies is off-limits for this job, so I couldn't fix it.
+- **Seed:** CLAUDE.md lets me pick a category and region by hand when the seed fails, so that failure alone wouldn't have stopped me.
+- **Check:** the check can't run, and CLAUDE.md forbids committing while it fails. Any article I wrote today would have been unvalidated and uncommittable, so I skipped the cycle.
+- **State:** no post for 2026-12-01 existed. The index and `posts/` both end at 2026-11-28.
+- **Log:** I wrote `logs/2026-12-01-run-skipped-missing-yaml.md` and left it uncommitted. `logs/claude-20261201-040004.log` was already untracked, and I left it alone.
+- **Next step:** someone needs to run `npm install` to restore the `yaml` package before the next run.
+[2026-12-01T04:00:24-06:00] Claude exit status: 0
