@@ -1,0 +1,44 @@
+# Topics so widely covered as "things you've never heard of" that they are not
+# obscure. scripts/seed.mjs prints this list each run. Curated by hand: add a
+# topic when it shows up as a cliché; the publishing job does not edit this file.
+Mpemba effect
+Lake Nyos / limnic eruptions
+Pitch drop experiment
+Egyptian blue
+Prussian blue
+Miyake events
+Antikythera mechanism
+Baghdad battery
+Voynich manuscript
+Tunguska event
+Phineas Gage
+Dancing plague of 1518
+Tanganyika laughter epidemic
+Great Molasses Flood
+London Beer Flood
+Halifax explosion
+Year Without a Summer (Tambora 1815)
+Carrington event
+Emu War
+Radium Girls
+Oklo natural nuclear reactor
+Centralia mine fire
+Dyatlov Pass incident
+Wow! signal
+The Bloop
+Lycurgus Cup
+Roman concrete
+Damascus steel
+Greek fire
+Stanislav Petrov / Vasili Arkhipov
+Tsar Bomba
+Kessler syndrome
+Mary Toft
+Tarrare
+Ötzi the Iceman
+Göbekli Tepe
+Svalbard Global Seed Vault
+Immortal jellyfish (Turritopsis)
+Tardigrades
+Gimli Glider
+Mars Climate Orbiter unit error

@@ -13,7 +13,8 @@
       "Bash(git diff --stat)",
       "Bash(git diff --staged --stat)",
       "Bash(git add *)",
-      "Bash(git commit *)"
+      "Bash(git commit *)",
+      "Bash(npm run seed)"
     ],
     "deny": [
       "Edit(./.git/**)",
