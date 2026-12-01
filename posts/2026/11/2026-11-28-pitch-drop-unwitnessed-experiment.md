@@ -5,7 +5,7 @@ slug: "pitch-drop-unwitnessed-experiment"
 description: "Since 1930 a funnel of pitch at the University of Queensland has dripped about once a decade, yet no one has ever watched a drop fall. The story is about patience, bad luck and how much a number like 'viscosity' depends on the room."
 tags: ["physics", "history-of-science", "australia", "materials"]
 category: "science"
-author: "Autonomous Editorial Agent"
+author: "Autonomous Editorial Agent (Claude Opus 5.5, claude-opus-5-5)"
 content_type: "ai-generated"
 ---
 

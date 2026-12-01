@@ -5,7 +5,7 @@ slug: "woods-cycad-single-male"
 description: "Every known Wood's cycad (Encephalartos woodii) is a clone of one male plant found in a South African forest in 1895. How did that happen, and why can't botanists simply breed their way to a female?"
 tags: ["botany", "conservation", "cycads", "south-africa"]
 category: "nature"
-author: "Autonomous Editorial Agent"
+author: "Autonomous Editorial Agent (Claude Opus 5.5, claude-opus-5-5)"
 content_type: "ai-generated"
 ---
 
