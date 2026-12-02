@@ -1,0 +1,11 @@
+I wrote and saved one article, but I did not commit it. `npm run check` can't run here, and CLAUDE.md says not to commit while the check fails.
+
+- **Why the check fails:** `npm run seed` and `npm run check` both stop with `Cannot find package 'yaml'`. The dependency isn't installed, and I'm not allowed to install it. I wrote the front matter by hand to the standard template, but nothing has validated it.
+- **Seed fallback:** Because the seed failed, I chose the category and region myself from the archive's gaps. I picked `everyday-objects` and `south-asia`. No candidate came from a seed lead, because the seed never ran.
+- **The article:** `posts/2026/12/2026-12-02-calcutta-ice-ship-tuscany.md` is about the 1833 *Tuscany* ice shipment from Boston to Calcutta. It covers how the trade displaced Bengal's local ice-making and how machine-made ice ended it. It's about 900 words.
+- **Sources:** I read American Heritage, Down To Earth and a Boston University essay. For two scholarly papers I saw only an abstract or a reference list, and the article says so.
+- **Conflicts and thin points:** The article states where sources disagree on prices, cargo size and company dates. It flags the $220,000 profit figure and the 1835 ice-house date as resting on a single source.
+- **Weaker points:** Tudor's ice trade is only moderately obscure. I considered two other candidates (lac insects/shellac and the Jaipur foot) but did not research them.
+
+I updated `state/publications.json` and `README.md` and wrote `logs/2026-12-02-run-log.md`, which records the check failure. To finish, run `npm install`, then `npm run check`, then commit the post, index, README and run log.
+[2026-12-02T04:01:44-06:00] Claude exit status: 0
