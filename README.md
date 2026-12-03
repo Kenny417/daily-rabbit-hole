@@ -18,3 +18,4 @@ Surprising stories behind overlooked science, history, technology, geography, ar
 - 2026-11-27 — [The Blue That Glows in the Dark You Can't See: Egyptian Blue's Second Life](posts/2026/11/2026-11-27-egyptian-blue-invisible-glow.md)
 - 2026-11-28 — [The Drop Nobody Saw: A Century-Long Experiment That Keeps Missing Its Own Punchline](posts/2026/11/2026-11-28-pitch-drop-unwitnessed-experiment.md)
 - 2026-12-02 — [Slush from Chinsurah, Ice from Massachusetts: The Winter That Sailed to Calcutta](posts/2026/12/2026-12-02-calcutta-ice-ship-tuscany.md)
+- 2026-12-03 — [A Ditch Dug for Three Centuries: Mexico City's Long War on Its Own Lake](posts/2026/12/2026-12-03-mexico-city-desague-cut.md)

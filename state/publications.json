@@ -107,5 +107,15 @@
     "tags": ["ice-trade", "colonial-india", "kolkata", "refrigeration"],
     "category": "everyday-objects",
     "region": "south-asia"
+  },
+  {
+    "date": "2026-12-03",
+    "slug": "mexico-city-desague-cut",
+    "title": "A Ditch Dug for Three Centuries: Mexico City's Long War on Its Own Lake",
+    "topic": "Mexico City's Desagüe: Enrico Martínez's 1607 Huehuetoca tunnel, the 1629 flood, the Nochistongo open cut (1789), the Gran Canal (1900), and subsidence",
+    "path": "posts/2026/12/2026-12-03-mexico-city-desague-cut.md",
+    "tags": ["civil-engineering", "hydrology", "colonial-mexico", "urban-history"],
+    "category": "engineering",
+    "region": "latin-america-caribbean"
   }
 ]

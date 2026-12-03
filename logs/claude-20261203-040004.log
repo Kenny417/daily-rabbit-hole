@@ -1,0 +1,24 @@
+I wrote today's article, but I did not commit it. `npm run check` fails to start because the `yaml` npm package isn't installed, and CLAUDE.md says not to commit while the check fails. I'm not allowed to install dependencies.
+
+The same missing package broke `npm run seed` earlier. Because of that:
+- **Assignment:** I picked the category and region myself (**engineering**, **latin-america-caribbean**), because no post uses engineering yet and only one region has been used.
+- **Leads:** There were no random leads, so none of the three candidates came from one.
+- **Seed log:** There's no seed log for today.
+
+**Article:** "A Ditch Dug for Three Centuries: Mexico City's Long War on Its Own Lake" is at `posts/2026/12/2026-12-03-mexico-city-desague-cut.md`. It covers:
+- Enrico Martínez's drainage works at Huehuetoca, begun in 1607.
+- The 1629 flood.
+- The open cut finished in 1789.
+- The Gran Canal of 1900.
+- The ground sinking in Mexico City today.
+
+I also updated `state/publications.json` and `README.md`, and wrote the run log at `logs/2026-12-03-run-log.md`.
+
+**Weak points in the research:**
+- Most of the sources I could open were secondary. Several PDFs and journal pages wouldn't load, and I never read the main scholarly accounts (Mathes 1970, Hoberman 1974) in full.
+- Martínez's arrest rests only on the Wikipedia article about him. The article says it is not independently verified.
+- I couldn't verify a tunnel length for Martínez's tunnel, so the article doesn't state one.
+- The 30,000 death toll and the roughly 60,000 workers are flagged in the article as estimates.
+
+**To finish:** install dependencies outside this job, run `npm run check`, fix any errors, then commit the post, `state/publications.json`, `README.md` and the run log.
+[2026-12-03T04:06:25-06:00] Claude exit status: 0
