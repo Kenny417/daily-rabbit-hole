@@ -1,0 +1,12 @@
+An article already exists for today (2026-12-04). I'm stopping without running the seed or changing any files.
+
+**SKIPPED_ALREADY_PUBLISHED**
+
+`state/publications.json` has two entries dated 2026-12-04:
+- `posts/2026/12/2026-12-04-primus-stove-polar-kitchen.md`: "Four Ounces of Brass: The Pocket Stove That Rewrote the Polar Kitchen"
+- `posts/2026/12/2026-12-04-tahitian-mourner-costume.md`: "The Mask That Hid a Mourner: Inside Tahiti's Chief Mourner Costume"
+
+I didn't open the post files to confirm they exist, because the index entries were enough to stop on.
+
+Two articles for one day looks like a duplicate publication. CLAUDE.md allows only one per day, and I can't delete or modify existing articles. The project owner may want to review it.
+[2026-12-04T04:00:11-06:00] Claude exit status: 0
