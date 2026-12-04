@@ -204,7 +204,7 @@ ${canonical}
     <ul>
       <li><a href="/">Articles</a></li>
       <li><a href="/tags/">Topics</a></li>
-      <li><a href="/feed.xml">RSS</a></li>
+      <li><a href="/subscribe/">RSS</a></li>
     </ul>
   </nav>
 </header>
@@ -253,6 +253,73 @@ ${p.html}
   ${next ? `<a class="next" href="/posts/${esc(next.slug)}/"><small>Next</small>${esc(next.title)}</a>` : '<span></span>'}
 </nav>`,
   });
+
+// Browsers no longer offer to subscribe when they open a feed (they show raw
+// XML), so the RSS nav link points here: the feed URL to copy, one-click links
+// for web readers, and a feed:// link that desktop and mobile readers handle.
+function subscribePage() {
+  // Without SITE_URL the absolute URL is filled in by the script below.
+  const feedUrl = SITE.url ? `${SITE.url}/feed.xml` : '/feed.xml';
+  const readers = [
+    ['Feedly', (u) => `https://feedly.com/i/subscription/feed/${u}`],
+    ['Inoreader', (u) => `https://www.inoreader.com/?add_feed=${encodeURIComponent(u)}`],
+    ['NewsBlur', (u) => `https://www.newsblur.com/?url=${encodeURIComponent(u)}`],
+  ];
+  const feedScheme = (u) => u.replace(/^https?:\/\//, 'feed://');
+  return layout({
+    title: 'Subscribe',
+    description: `Follow ${SITE.title} in your RSS reader.`,
+    path: '/subscribe/',
+    body: `<section class="listing-head"><h1>Subscribe</h1>
+<p class="dek">A new article lands most days. Follow along in any RSS reader, with no account or email address needed.</p></section>
+<div class="subscribe">
+  <h2>Copy the feed address</h2>
+  <p>Paste it into your reader's “add feed” or “subscribe” box.</p>
+  <div class="feed-url">
+    <input id="feed-url" type="text" readonly value="${esc(feedUrl)}" aria-label="Feed address">
+  </div>
+
+  <h2>Or add it in one click</h2>
+  <ul class="readers">
+${readers.map(([name, href]) => `    <li><a data-reader="${esc(name)}" href="${esc(href(feedUrl))}" rel="noopener">${esc(name)}</a></li>`).join('\n')}
+    <li><a data-reader="app" href="${esc(feedScheme(feedUrl))}">Open in a reader app</a></li>
+  </ul>
+  <p class="note">“Open in a reader app” works when an app such as NetNewsWire or Reeder is installed. Otherwise, copy the address above.</p>
+
+  <h2>What is RSS?</h2>
+  <p>RSS is an open format that websites use to publish their newest articles. A reader app checks the feeds you follow and collects new articles in one place, with no algorithm, tracking or inbox. If you don't use a reader yet, a free web reader such as Feedly or Inoreader is the easiest way to start.</p>
+  <p class="note">Looking for the raw feed? <a href="/feed.xml">feed.xml</a></p>
+</div>
+<script>
+(function () {
+  var input = document.getElementById('feed-url');
+  var url = new URL('/feed.xml', location.href).href;
+  if (input.value !== url) {
+    input.value = url;
+    var make = {
+      Feedly: function (u) { return 'https://feedly.com/i/subscription/feed/' + u; },
+      Inoreader: function (u) { return 'https://www.inoreader.com/?add_feed=' + encodeURIComponent(u); },
+      NewsBlur: function (u) { return 'https://www.newsblur.com/?url=' + encodeURIComponent(u); },
+      app: function (u) { return u.replace(/^https?:\\/\\//, 'feed://'); }
+    };
+    document.querySelectorAll('[data-reader]').forEach(function (a) { a.href = make[a.dataset.reader](url); });
+  }
+  input.addEventListener('focus', function () { input.select(); });
+  if (!navigator.clipboard) return;
+  var btn = document.createElement('button');
+  btn.type = 'button';
+  btn.textContent = 'Copy';
+  input.parentNode.appendChild(btn);
+  btn.addEventListener('click', function () {
+    navigator.clipboard.writeText(input.value).then(function () {
+      btn.textContent = 'Copied';
+      setTimeout(function () { btn.textContent = 'Copy'; }, 2000);
+    });
+  });
+})();
+</script>`,
+  });
+}
 
 function rss(posts) {
   const item = (p) => `<item>
@@ -352,6 +419,8 @@ ${byTag.get(t).map(card).join('\n')}
   );
 }
 
+await writeOut('subscribe/index.html', subscribePage());
+
 // 404 (Cloudflare Pages serves dist/404.html for unknown paths)
 await writeOut(
   '404.html',
@@ -372,6 +441,7 @@ if (SITE.url) {
       ...posts.map((p) => ({ path: `/posts/${p.slug}/`, lastmod: p.date })),
       { path: '/tags/', lastmod: posts[0]?.date },
       ...tags.map((t) => ({ path: `/tags/${tagSlug(t)}/`, lastmod: byTag.get(t)[0].date })),
+      { path: '/subscribe/' },
     ]),
   );
 } else {
