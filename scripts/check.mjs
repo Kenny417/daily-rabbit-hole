@@ -16,7 +16,8 @@ const warn = (where, msg) => warnings.push(`${where}: ${msg}`);
 
 const REQUIRED = ['title', 'date', 'slug', 'description', 'tags', 'author', 'content_type'];
 const DATE_RE = /^\d{4}-\d{2}-\d{2}$/;
-const FILE_RE = /^posts\/(\d{4})\/(\d{2})\/(\d{4}-\d{2}-\d{2})-([a-z0-9]+(?:-[a-z0-9]+)*)\.md$/;
+const NOTES_RULE_SINCE = '2026-12-05';
+const FILE_RE =/^posts\/(\d{4})\/(\d{2})\/(\d{4}-\d{2}-\d{2})-([a-z0-9]+(?:-[a-z0-9]+)*)\.md$/;
 
 async function walk(dir) {
   const entries = await readdir(dir, { withFileTypes: true }).catch(() => []);
@@ -80,12 +81,12 @@ for (const file of (await walk(path.join(ROOT, 'posts'))).sort()) {
   const body = m[2];
   const h1s = body.split('\n').filter((l) => /^# \S/.test(l)).length;
   if (h1s !== 1) err(where, `body must have exactly one H1 heading (found ${h1s})`);
-  checkSources(where, body);
+  checkSources(where, body, fm.date);
 }
 
 // build.mjs links "[N]" markers to the Nth item of the numbered list under
 // "## Sources"; anything else silently leaves citations unlinked.
-function checkSources(where, body) {
+function checkSources(where, body, date) {
   const lines = body.split('\n');
   const start = lines.findIndex((l) => /^##\s+Sources\s*$/.test(l));
   if (start === -1) return err(where, 'no "## Sources" section');
@@ -96,7 +97,9 @@ function checkSources(where, body) {
   if (!items.length) return err(where, 'Sources must be a numbered list ("1. …")');
   if (section.some((l) => /^[-*+]\s/.test(l))) err(where, 'Sources mixes bullet items with the numbered list');
   const lastItem = section.findLastIndex((l) => /^\d+\.\s/.test(l));
-  if (section.slice(lastItem + 1).some((l) => l.trim() && !/^\s/.test(l))) {
+  // Earlier posts stay exactly as written (they record how the project
+  // evolved); the rule against notes after Sources starts with this date.
+  if (!(date < NOTES_RULE_SINCE) && section.slice(lastItem + 1).some((l) => l.trim() && !/^\s/.test(l))) {
     warn(where, 'text after the Sources list (put notes in the run log)');
   }
   const n = items.length;
