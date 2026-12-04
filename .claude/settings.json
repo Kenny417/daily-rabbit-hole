@@ -12,20 +12,17 @@
       "Bash(git diff --staged)",
       "Bash(git diff --stat)",
       "Bash(git diff --staged --stat)",
-      "Bash(git add *)",
-      "Bash(git commit *)",
       "Bash(npm run seed)",
       "Bash(date +%F)",
       "Bash(npm run check)",
       "Bash(mkdir -p .research-cache)",
       "Edit(./README.md)",
-      "Bash(npm run check)",
       "Bash(pdftotext *)",
       "Bash(pdfinfo *)",
       "Bash(pdftoppm *)",
       "Bash(pdfimages *)",
       "Bash(tesseract *)",
-      "Bash(curl *)"
+      "Bash(npm run fetch-source -- *)"
     ],
     "deny": [
       "Edit(./.git/**)",

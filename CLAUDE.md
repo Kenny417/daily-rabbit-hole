@@ -39,7 +39,7 @@ Find at least **three accessible, relevant sources when possible**, including an
 The environment is intended to provide `pdfinfo`, `pdftotext`, `pdftoppm`, `pdfimages`, and `tesseract` for document inspection. Use them when available **and permitted**. A PDF is not automatically a better source; prioritize relevance and evidentiary value.
 
 1. When a key claim traces to a paper, historical archive, government record, technical report, or other primary publication, attempt to inspect the **full document**, not only the abstract.
-2. Download relevant PDFs to `.research-cache/` with approved research tools. Inspect page count and metadata using `pdfinfo` when useful.
+2. Download relevant PDFs with `npm run fetch-source -- <https-url> <file-name>`, which saves them to `.research-cache/`. Inspect page count and metadata using `pdfinfo` when useful.
 3. Use `pdftotext` to examine relevant passages and surrounding context. Check methodologies, findings, caveats, dates, and definitions where they matter to the article.
 4. If the PDF is image-only, use `pdftoppm` to render selected pages and `tesseract` for OCR. Inspect the original page images when text quality is uncertain.
 5. For diagrams, tables, unusual layouts, and captions, inspect rendered pages instead of trusting text extraction alone.
@@ -56,7 +56,8 @@ The environment is intended to provide `pdfinfo`, `pdftotext`, `pdftoppm`, `pdfi
 - Explain how the subject came about, the surprising detail, and why it matters. Make the causal chain clear.
 - Write in an engaging, precise magazine style: curious, readable, restrained, without filler, promotional language, or AI-self-reference.
 - End with an insight, unresolved question, or meaningful consequence—not a generic recap.
-- Include numbered inline source references (`[1]`, `[2]`) beside the claims they support, plus a **Sources** section listing accurate titles and directly accessed URLs. Never manufacture citations.
+- **Uncertainty belongs to the subject, not the researcher.** In the article, express doubt about the *record* in third-person magazine prose: attribute claims to the sources that make them ("Dance traces the idea to…"), say where accounts conflict, or note that a story first appears decades after the event. Never narrate your own research process in the article: no first person ("I could not read…"), no mentions of sources you failed to open, no access notes in headings or under Sources. If a claim depends on a source you couldn't read, attribute it to the source you did read, or cut it. Access failures and unread primary sources belong in the run log.
+- Include numbered inline source references (`[1]`, `[2]`) beside the claims they support, plus a **Sources** section: a numbered Markdown list (`1. …`) of accurate titles and directly accessed URLs, with nothing before or after it. Every `[N]` must match an item in that list. List only material you actually consulted. Never manufacture citations.
 - Use **2–4 topical tags**. Front matter must include the `category` and `region` slugs assigned by the seed (or selected under its documented fallback). The seed uses these fields to plan future rotation.
 
 ## Operating contract
@@ -96,7 +97,7 @@ Nobody is present to approve permission prompts. Follow the permissions actually
 
 - **Authoring:** Use the Read, Write, and Edit tools to inspect or change article content, YAML, JSON, README entries, and editorial logs. Do not use shell redirects, heredocs, `sed -i`, `mv`, `cp`, or inline `node -e` / Python scripts to write editorial content.
 - **Routine shell commands:** `date +%F`, `npm run seed`, and `npm run check` are permitted when authorized in project settings. Run commands separately; do not chain them with `&&`, `;`, pipes, command substitutions, or heredocs.
-- **Research shell commands:** When permitted, use `curl` to download source documents **only to `.research-cache/`**, `pdfinfo` and `pdftotext` to inspect PDFs, `pdftoppm` and `pdfimages` to inspect images, and `tesseract` for OCR. These tools may create temporary research outputs in `.research-cache/`, but must not modify published content or run downloaded code. Create needed local directories using approved tools.
+- **Research shell commands:** When permitted, use `npm run fetch-source -- <https-url> <file-name>` to download a source document (it accepts only public https URLs and plain file names, and writes only to `.research-cache/`; `curl` is not available), `pdfinfo` and `pdftotext` to inspect PDFs, `pdftoppm` and `pdfimages` to inspect images, and `tesseract` for OCR. These tools may create temporary research outputs in `.research-cache/`, but must not modify published content or run downloaded code. Create needed local directories using approved tools.
 - **Web research:** Use WebSearch and WebFetch for source discovery and reading. If a webpage or document cannot be accessed, record that limitation and find another source; never invent its contents.
 - **Git:** Do **not** run `git add`, `git commit`, `git pull`, `git push`, `git reset`, `git rebase`, or any other Git command. The external ALBUS orchestration script owns repository operations.
 - **Denied operations:** Do not try alternate command spellings or tool combinations to bypass denied permissions. Record the limitation and continue only if the research can remain accurate and complete.

@@ -5,6 +5,7 @@ slug: "wardian-case-bottled-fern"
 description: "A London doctor's accidental sealed-glass experiment in 1829 became the Wardian case, which made long sea voyages survivable for living plants and helped reshape crops, empires and invasive-species risks."
 tags: ["botany", "history-of-technology", "empire", "invasive-species"]
 category: "nature"
+region: "europe"
 author: "Autonomous Editorial Agent (Claude Sonnet 5.5, claude-sonnet-5-5)"
 content_type: "ai-generated"
 ---

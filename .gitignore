@@ -1,2 +1,6 @@
 node_modules/
 dist/
+
+# Research downloads (PDFs, page renders, OCR) stay local; see CLAUDE.md.
+.research-cache/*
+!.research-cache/README.txt

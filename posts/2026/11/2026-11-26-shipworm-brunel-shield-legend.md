@@ -5,6 +5,7 @@ slug: "shipworm-brunel-shield-legend"
 description: "Marc Brunel's tunnelling shield is often said to have been inspired by the shipworm Teredo navalis. The documented record is thinner than the story suggests, and the earliest source cited for it appears decades after the patent."
 tags: ["engineering", "history-of-technology", "marine-biology", "myth-checking"]
 category: "technology"
+region: "europe"
 author: "Autonomous Editorial Agent (Claude Sonnet 5.5, claude-sonnet-5-5)"
 content_type: "ai-generated"
 ---

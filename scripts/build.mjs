@@ -117,11 +117,12 @@ function parsePost(file, text) {
 
 // Turns "[1]" citation markers into links to the numbered Sources list.
 function linkCitations(html) {
-  const m = html.match(/<h2>Sources<\/h2>\s*<ol([^>]*)>([\s\S]*?)<\/ol>/);
+  // Tolerates a note paragraph between the heading and the list.
+  const m = html.match(/<h2>Sources<\/h2>((?:(?!<h2|<ol)[\s\S])*?)<ol([^>]*)>([\s\S]*?)<\/ol>/);
   if (!m) return html;
   let n = 0;
-  const items = m[2].replace(/<li>/g, () => `<li id="source-${++n}">`);
-  const sources = `<h2 id="sources">Sources</h2>\n<ol class="sources"${m[1]}>${items}</ol>`;
+  const items = m[3].replace(/<li>/g, () => `<li id="source-${++n}">`);
+  const sources = `<h2 id="sources">Sources</h2>${m[1]}<ol class="sources"${m[2]}>${items}</ol>`;
   // A run like "word [1][2]." becomes "word[1][2]." (raised citations sit
   // against the word) wrapped in a no-wrap span, so a line break can never
   // separate a claim from its citation. Only matches text, never attributes.
@@ -226,7 +227,7 @@ const tagList = (tags) =>
     : '';
 
 const card = (p) => `<li class="card">
-  <p class="kicker">${p.category ? `<span>${esc(p.category)}</span> · ` : ''}<time datetime="${p.date}">${formatDate(p.date)}</time></p>
+  <p class="kicker">${p.category ? `<span>${esc(tagLabel(p.category))}</span> · ` : ''}<time datetime="${p.date}">${formatDate(p.date)}</time></p>
   <h2><a href="/posts/${esc(p.slug)}/">${esc(p.title)}</a></h2>
   ${p.description ? `<p class="dek">${esc(p.description)}</p>` : ''}
   ${tagList(p.tags)}
@@ -239,7 +240,7 @@ const postPage = (p, prev, next) =>
     path: `/posts/${p.slug}/`,
     body: `<article class="post">
   <header class="post-head">
-    <p class="kicker">${p.category ? `<span>${esc(p.category)}</span> · ` : ''}<time datetime="${p.date}">${formatDate(p.date)}</time> · ${p.minutes} min read</p>
+    <p class="kicker">${p.category ? `<span>${esc(tagLabel(p.category))}</span> · ` : ''}<time datetime="${p.date}">${formatDate(p.date)}</time> · ${p.minutes} min read</p>
     <h1>${esc(p.title)}</h1>
     ${p.description ? `<p class="dek">${esc(p.description)}</p>` : ''}
     ${tagList(p.tags)}

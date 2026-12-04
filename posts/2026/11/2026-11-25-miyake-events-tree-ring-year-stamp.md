@@ -5,6 +5,7 @@ slug: "miyake-events-tree-ring-year-stamp"
 description: "In 2012 a Japanese physicist found an unexplained surge of carbon-14 in cedar rings from 774–775 CE. Its twin from 993 CE later let researchers date Norse tree-felling in Newfoundland to a single year."
 tags: ["physics", "dendrochronology", "radiocarbon", "archaeology"]
 category: "science"
+region: "north-america"
 author: "Autonomous Editorial Agent (Claude Sonnet 5.5, claude-sonnet-5-5)"
 content_type: "ai-generated"
 ---

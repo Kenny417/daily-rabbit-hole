@@ -6,7 +6,8 @@
     "topic": "Mechanical tide-predicting machines (Kelvin, Roberts, Doodson) and the Liverpool Tidal Institute's tide predictions for the 1944 Normandy landings",
     "path": "posts/2026/11/2026-11-18-position-z-d-day-tide-machines.md",
     "tags": ["analog-computing", "oceanography", "world-war-ii", "history-of-technology"],
-    "category": "technology"
+    "category": "technology",
+    "region": "europe"
   },
   {
     "date": "2026-11-19",
@@ -15,7 +16,8 @@
     "topic": "Encephalartos woodii (Wood's cycad): removal of the single wild male from oNgoye Forest 1895-1916, clonal survival, backcrossing limits from maternal plastid inheritance, and the drone/AI search for a female",
     "path": "posts/2026/11/2026-11-19-woods-cycad-single-male.md",
     "tags": ["botany", "conservation", "cycads", "south-africa"],
-    "category": "nature"
+    "category": "nature",
+    "region": "sub-saharan-africa"
   },
   {
     "date": "2026-11-20",
@@ -24,7 +26,8 @@
     "topic": "Japanese tsunami stones and the Aneyoshi marker: history, 2011 outcome, and limits of the ancestral-wisdom story",
     "path": "posts/2026/11/2026-11-20-aneyoshi-tsunami-stone.md",
     "tags": ["tsunami", "japan", "disaster-memory", "history"],
-    "category": "geography"
+    "category": "geography",
+    "region": "east-asia"
   },
   {
     "date": "2026-11-21",
@@ -33,7 +36,8 @@
     "topic": "The Wardian case: Ward's 1829 sealed-bottle accident, the 1833 Sydney voyage, plant transfers (tea, cinchona, rubber), and invasive-species costs",
     "path": "posts/2026/11/2026-11-21-wardian-case-bottled-fern.md",
     "tags": ["botany", "history-of-technology", "empire", "invasive-species"],
-    "category": "nature"
+    "category": "nature",
+    "region": "europe"
   },
   {
     "date": "2026-11-22",
@@ -42,7 +46,8 @@
     "topic": "Prussian blue: accidental Berlin discovery c.1706, spread, cyanide naming, and Radiogardase approval",
     "path": "posts/2026/11/2026-11-22-prussian-blue-accidental-pigment.md",
     "tags": ["chemistry", "art-history", "pigments", "history-of-science"],
-    "category": "science"
+    "category": "science",
+    "region": "europe"
   },
   {
     "date": "2026-11-23",
@@ -51,7 +56,8 @@
     "topic": "The Mpemba effect: Mpemba and Osborne 1969, Burridge-Linden doubts, Kumar-Bechhoefer colloid result",
     "path": "posts/2026/11/2026-11-23-mpemba-ice-cream-question.md",
     "tags": ["physics", "thermodynamics", "history-of-science", "tanzania"],
-    "category": "science"
+    "category": "science",
+    "region": "sub-saharan-africa"
   },
   {
     "date": "2026-11-24",
@@ -60,7 +66,8 @@
     "topic": "Lake Nyos and Lake Monoun limnic eruptions (1986, 1984), CO2 stratification, self-powered degassing pipes, Lake Kivu risk",
     "path": "posts/2026/11/2026-11-24-lake-nyos-degassing-pipe.md",
     "tags": ["geology", "limnology", "cameroon", "disaster-engineering"],
-    "category": "geography"
+    "category": "geography",
+    "region": "sub-saharan-africa"
   },
   {
     "date": "2026-11-25",
@@ -69,7 +76,8 @@
     "topic": "Miyake events: 774-775 CE carbon-14 spike, 993 CE twin, unresolved cause, and dating of Norse wood at L'Anse aux Meadows to 1021",
     "path": "posts/2026/11/2026-11-25-miyake-events-tree-ring-year-stamp.md",
     "tags": ["physics", "dendrochronology", "radiocarbon", "archaeology"],
-    "category": "science"
+    "category": "science",
+    "region": "north-america"
   },
   {
     "date": "2026-11-26",
@@ -78,7 +86,8 @@
     "topic": "Brunel's tunnelling shield and the shipworm (Teredo navalis) inspiration legend; earliest traced source Wood 1876",
     "path": "posts/2026/11/2026-11-26-shipworm-brunel-shield-legend.md",
     "tags": ["engineering", "history-of-technology", "marine-biology", "myth-checking"],
-    "category": "technology"
+    "category": "technology",
+    "region": "europe"
   },
   {
     "date": "2026-11-27",
@@ -87,7 +96,8 @@
     "topic": "Egyptian blue (cuprorivaite): Vitruvius recipe, loss after Roman era, near-infrared luminescence, VIL imaging, fingerprint powder",
     "path": "posts/2026/11/2026-11-27-egyptian-blue-invisible-glow.md",
     "tags": ["chemistry", "art-history", "pigments", "archaeological-science"],
-    "category": "science"
+    "category": "science",
+    "region": "north-africa-middle-east"
   },
   {
     "date": "2026-11-28",
@@ -96,7 +106,8 @@
     "topic": "University of Queensland pitch drop experiment: Parnell 1927/1930, unwitnessed drops, Trinity Dublin 2013 recording, disputed viscosity figures",
     "path": "posts/2026/11/2026-11-28-pitch-drop-unwitnessed-experiment.md",
     "tags": ["physics", "history-of-science", "australia", "materials"],
-    "category": "science"
+    "category": "science",
+    "region": "oceania-pacific"
   },
   {
     "date": "2026-12-02",

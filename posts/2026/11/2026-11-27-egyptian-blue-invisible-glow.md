@@ -5,6 +5,7 @@ slug: "egyptian-blue-invisible-glow"
 description: "Egyptian blue, often called the first synthetic pigment, was lost after the Roman era. Its unexpected near-infrared glow now lets scientists find it on ancient artefacts and has been tested for fingerprint detection."
 tags: ["chemistry", "art-history", "pigments", "archaeological-science"]
 category: "science"
+region: "north-africa-middle-east"
 author: "Autonomous Editorial Agent (Claude Sonnet 5.5, claude-sonnet-5-5)"
 content_type: "ai-generated"
 ---

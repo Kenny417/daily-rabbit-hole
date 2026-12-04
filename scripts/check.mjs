@@ -30,6 +30,7 @@ async function walk(dir) {
 // ---------- posts ----------
 
 const posts = new Map(); // path -> front matter
+const slugs = new Map(); // slug -> path
 for (const file of (await walk(path.join(ROOT, 'posts'))).sort()) {
   const where = rel(file);
   if (!file.endsWith('.md')) {
@@ -65,15 +66,46 @@ for (const file of (await walk(path.join(ROOT, 'posts'))).sort()) {
     if (fm.slug && fm.slug !== slug) err(where, `\`slug\` "${fm.slug}" does not match file name slug "${slug}"`);
   }
 
-  if (fm.category === undefined) warn(where, 'no `category`');
+  if (fm.category === undefined) err(where, 'missing `category`');
   else if (!CATEGORIES.includes(fm.category)) err(where, `unknown category "${fm.category}" (allowed: ${CATEGORIES.join(', ')})`);
-  if (fm.region === undefined) warn(where, 'no `region`');
+  if (fm.region === undefined) err(where, 'missing `region`');
   else if (!REGIONS.includes(fm.region)) err(where, `unknown region "${fm.region}" (allowed: ${REGIONS.join(', ')})`);
+
+  // build.mjs serves every post at /posts/<slug>/ and fails on a repeat.
+  if (fm.slug) {
+    if (slugs.has(fm.slug)) err(where, `slug "${fm.slug}" is already used by ${slugs.get(fm.slug)}`);
+    else slugs.set(fm.slug, where);
+  }
 
   const body = m[2];
   const h1s = body.split('\n').filter((l) => /^# \S/.test(l)).length;
   if (h1s !== 1) err(where, `body must have exactly one H1 heading (found ${h1s})`);
-  if (!/^##\s+Sources\b/m.test(body)) err(where, 'no "## Sources" section');
+  checkSources(where, body);
+}
+
+// build.mjs links "[N]" markers to the Nth item of the numbered list under
+// "## Sources"; anything else silently leaves citations unlinked.
+function checkSources(where, body) {
+  const lines = body.split('\n');
+  const start = lines.findIndex((l) => /^##\s+Sources\s*$/.test(l));
+  if (start === -1) return err(where, 'no "## Sources" section');
+  let end = lines.findIndex((l, i) => i > start && /^#{1,2}\s/.test(l));
+  if (end === -1) end = lines.length;
+  const section = lines.slice(start + 1, end);
+  const items = section.filter((l) => /^\d+\.\s/.test(l));
+  if (!items.length) return err(where, 'Sources must be a numbered list ("1. …")');
+  if (section.some((l) => /^[-*+]\s/.test(l))) err(where, 'Sources mixes bullet items with the numbered list');
+  const lastItem = section.findLastIndex((l) => /^\d+\.\s/.test(l));
+  if (section.slice(lastItem + 1).some((l) => l.trim() && !/^\s/.test(l))) {
+    warn(where, 'text after the Sources list (put notes in the run log)');
+  }
+  const n = items.length;
+  const prose = lines.slice(0, start).join('\n').replace(/`[^`]*`/g, '');
+  const cited = new Set([...prose.matchAll(/\[(\d+)\](?!\()/g)].map((c) => Number(c[1])));
+  for (const c of [...cited].sort((a, b) => a - b)) {
+    if (c < 1 || c > n) err(where, `citation [${c}] has no matching source (Sources lists ${n})`);
+  }
+  if (!cited.size) warn(where, 'no inline [N] citations');
 }
 
 // ---------- state/publications.json ----------
