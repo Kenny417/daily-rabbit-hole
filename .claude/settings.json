@@ -16,7 +16,13 @@
       "Bash(git commit *)",
       "Bash(npm run seed)",
       "Edit(./README.md)",
-      "Bash(npm run check)"
+      "Bash(npm run check)",
+      "Bash(pdftotext *)",
+      "Bash(pdfinfo *)",
+      "Bash(pdftoppm *)",
+      "Bash(pdfimages *)",
+      "Bash(tesseract *)",
+      "Bash(curl *)"
     ],
     "deny": [
       "Edit(./.git/**)",
