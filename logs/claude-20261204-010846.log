@@ -1,0 +1,14 @@
+PUBLISHED: `posts/2026/12/2026-12-04-primus-stove-polar-kitchen.md`, titled "Four Ounces of Brass: The Pocket Stove That Rewrote the Polar Kitchen".
+
+- **Assignment:** the seed gave category everyday-objects and region polar-oceans, and the article fits both.
+- **Topic:** the Primus pressure stove, which Frans Wilhelm Lindqvist adapted from a blowtorch in 1892, and the cooker Fridtjof Nansen built around it.
+- **Main source:** I read the scanned pages 120–122 of Nansen's *Farthest North*, vol. 2. I also used the Royal Museums Greenwich record of an 1875 Arctic cooking apparatus, a Linda Hall Library page on Lindqvist, and Wikipedia for the patent number and expedition list. Wikipedia is flagged as secondary in the article.
+- **Candidates:** the other two were Franklin's tinned food and the 1954 Busan portrait fire. I rejected both.
+- **Gaps:**
+  - The Gutenberg texts of Amundsen's *The South Pole* returned a 503 error. I only saw a summarized copy, so the article uses no Amundsen quotes and hedges his mention of the Primus.
+  - The Nansen page text is partly garbled, so I quoted only short, legible phrases.
+  - The 90–93 per cent efficiency figure is Nansen's report of Professor Torup's tests, and I did not see Torup's measurements.
+  - I did not inspect the patent itself.
+- **Updated files:** `state/publications.json`, `README.md`, and the run log `logs/2026-12-04-run-log.md`. I also created `.research-cache/` (it holds the downloaded Nansen pages).
+- **Check:** `npm run check` passed with 0 errors. It gave 11 warnings, all for older posts that have no `region`.
+[2026-12-04T01:10:58-06:00] Claude exit status: 0

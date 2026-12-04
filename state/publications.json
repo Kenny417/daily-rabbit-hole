@@ -117,5 +117,15 @@
     "tags": ["civil-engineering", "hydrology", "colonial-mexico", "urban-history"],
     "category": "engineering",
     "region": "latin-america-caribbean"
+  },
+  {
+    "date": "2026-12-04",
+    "slug": "primus-stove-polar-kitchen",
+    "title": "Four Ounces of Brass: The Pocket Stove That Rewrote the Polar Kitchen",
+    "topic": "The Primus pressure stove (Lindqvist 1892, from Nyberg's blowtorch) and Nansen's Farthest North cooker: fuel efficiency in polar travel",
+    "path": "posts/2026/12/2026-12-04-primus-stove-polar-kitchen.md",
+    "tags": ["polar-exploration", "history-of-technology", "stoves", "arctic"],
+    "category": "everyday-objects",
+    "region": "polar-oceans"
   }
 ]
