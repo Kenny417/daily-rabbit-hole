@@ -138,5 +138,15 @@
     "tags": ["polar-exploration", "history-of-technology", "stoves", "arctic"],
     "category": "everyday-objects",
     "region": "polar-oceans"
+  },
+  {
+    "date": "2026-12-04",
+    "slug": "tahitian-mourner-costume",
+    "title": "The Mask That Hid a Mourner: Inside Tahiti's Chief Mourner Costume",
+    "topic": "Tahitian Chief Mourner's costume (heva tupapa'u): materials, ritual use, Cook-voyage collection, conservation and materials analysis",
+    "path": "posts/2026/12/2026-12-04-tahitian-mourner-costume.md",
+    "tags": ["tahiti", "material-culture", "museum-conservation", "cook-voyages"],
+    "category": "art",
+    "region": "oceania-pacific"
   }
 ]

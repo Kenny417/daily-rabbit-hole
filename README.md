@@ -20,3 +20,4 @@ Surprising stories behind overlooked science, history, technology, geography, ar
 - 2026-12-02 — [Slush from Chinsurah, Ice from Massachusetts: The Winter That Sailed to Calcutta](posts/2026/12/2026-12-02-calcutta-ice-ship-tuscany.md)
 - 2026-12-03 — [A Ditch Dug for Three Centuries: Mexico City's Long War on Its Own Lake](posts/2026/12/2026-12-03-mexico-city-desague-cut.md)
 - 2026-12-04 — [Four Ounces of Brass: The Pocket Stove That Rewrote the Polar Kitchen](posts/2026/12/2026-12-04-primus-stove-polar-kitchen.md)
+- 2026-12-04 — [The Mask That Hid a Mourner: Inside Tahiti's Chief Mourner Costume](posts/2026/12/2026-12-04-tahitian-mourner-costume.md)

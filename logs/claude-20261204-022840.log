@@ -1,0 +1,9 @@
+PUBLISHED: `posts/2026/12/2026-12-04-tahitian-mourner-costume.md`
+
+- **Article:** "The Mask That Hid a Mourner: Inside Tahiti's Chief Mourner Costume." The seed assigned category art and region oceania-pacific, so it covers the heva tupapa'u, the costume Tahitians wore to mourn a high-ranking person.
+- **Candidates:** Two others were considered. The Papunya Honey Ant mural lost because I couldn't reach the detailed scholarly essay on it. Edward Milner's Preston parks (the lead-derived candidate) lost because it fits neither "art" nor the region well.
+- **Sources:** The article cites four. These are the Pitt Rivers conservation case study, Te Papa's object record, a British Museum materials study and a Royal Museums Greenwich engraving record. The materials study was read only as an abstract page.
+- **Caveats:** Banks's own journal passage wasn't reachable, so his part in the ceremony is attributed to Te Papa. Two claims I'd seen only in search snippets were dropped. No PDFs were inspected.
+- **Files updated:** `state/publications.json`, `README.md`, and the run log `logs/2026-12-04-run-tahitian-mourner-costume.md`. The earlier post for today was left untouched.
+- **Validation:** `npm run check` passed with 15 posts, 15 index records and 0 warnings.
+[2026-12-04T02:31:01-06:00] Claude exit status: 0

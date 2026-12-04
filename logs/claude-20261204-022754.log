@@ -1,0 +1,7 @@
+`SKIPPED_ALREADY_PUBLISHED`: an article for 2026-12-04 already exists, so I stopped before running the seed or changing any files.
+
+- **Title:** "Four Ounces of Brass: The Pocket Stove That Rewrote the Polar Kitchen"
+- **Path:** `posts/2026/12/2026-12-04-primus-stove-polar-kitchen.md`
+
+The file is on disk and listed in `state/publications.json`.
+[2026-12-04T02:27:59-06:00] Claude exit status: 0
