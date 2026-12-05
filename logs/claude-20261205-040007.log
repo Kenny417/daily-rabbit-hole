@@ -1,0 +1,12 @@
+PUBLISHED: `posts/2026/12/2026-12-05-cherokee-phoenix-boston-type.md`, "Cast in Boston: How a Type Foundry Redrew the Cherokee Alphabet" (history, north-america). `npm run check` passed with 0 warnings, and I updated `state/publications.json`, `README.md` and the run log, `logs/2026-12-05-run-cherokee-phoenix-type.md`.
+
+The article covers how the first Cherokee type was cast in Boston from Samuel Worcester's drawings. It says the foundry simplified some of Sequoyah's characters. It also covers Worcester's later complaints about badly cast type.
+
+**Evidence limits:**
+- The foundry's name and its simplifications rest on one secondary source, a 2002 UNC master's paper by William Joseph Thomas. I read the relevant passages of that PDF but not all 81 pages.
+- Library of Congress, core.ac.uk and Chronicling America returned 403 errors, and the Phoenix's first-issue page returned 404, so I read no original newspaper text beyond a summary of the prospectus.
+- The article hedges the claims I couldn't corroborate and says where sources conflict. I removed several claims I couldn't support.
+- One download command was denied because I wrote it incorrectly, and I did not retry it.
+
+I considered two other candidates from the seed's random leads. The Millard Naylor football lead depended on paywalled newspapers, and the Plum Point Bend lead depended on print books.
+[2026-12-05T04:03:04-06:00] Claude exit status: 0

@@ -148,5 +148,15 @@
     "tags": ["tahiti", "material-culture", "museum-conservation", "cook-voyages"],
     "category": "art",
     "region": "oceania-pacific"
+  },
+  {
+    "date": "2026-12-05",
+    "slug": "cherokee-phoenix-boston-type",
+    "title": "Cast in Boston: How a Type Foundry Redrew the Cherokee Alphabet",
+    "topic": "Cherokee Phoenix (1828): casting of the first Cherokee type in Boston from Worcester's drawings, foundry simplifications, ABCFM role, later casting problems",
+    "path": "posts/2026/12/2026-12-05-cherokee-phoenix-boston-type.md",
+    "tags": ["cherokee", "printing-history", "typography", "indigenous-history"],
+    "category": "history",
+    "region": "north-america"
   }
 ]
