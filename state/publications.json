@@ -158,5 +158,15 @@
     "tags": ["cherokee", "printing-history", "typography", "indigenous-history"],
     "category": "history",
     "region": "north-america"
+  },
+  {
+    "date": "2026-12-06",
+    "slug": "bisokotuwa-valve-pit-sri-lanka",
+    "title": "The Valve Pit Without Valves: Sri Lanka's Reservoir Wells and an Engineer's Confident Guess",
+    "topic": "Sri Lankan bisokotuwa (reservoir sluice well): Parker's 1909 'valve-pit' claim, colonial restoration with gates, Jayawardana's 2022 critique",
+    "path": "posts/2026/12/2026-12-06-bisokotuwa-valve-pit-sri-lanka.md",
+    "tags": ["irrigation", "sri-lanka", "history-of-engineering", "colonial-science"],
+    "category": "engineering",
+    "region": "south-asia"
   }
 ]

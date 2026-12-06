@@ -1,0 +1,11 @@
+**PUBLISHED**: `posts/2026/12/2026-12-06-bisokotuwa-valve-pit-sri-lanka.md`
+
+The article is "The Valve Pit Without Valves: Sri Lanka's Reservoir Wells and an Engineer's Confident Guess" (engineering, south-asia). `npm run check` passed with 0 warnings.
+
+- **Topic:** Henry Parker's 1909 claim that ancient Sinhalese engineers invented the valve pit, and the British restoration of old reservoir wells with gates based on it. A 2022 historical review argues the evidence for ancient gates was thin.
+- **Sources:** The article rests mainly on one source, the full 2022 Jayawardana paper (downloaded and read with `pdftotext`, no OCR). The two other sources are abstract pages only: a 2016 conference paper and a 2023 book chapter. I didn't read the original Parker text, only Jayawardana's quotations of it. Corroboration beyond Jayawardana is limited to the 2016 abstract's valve-pit-misconception statement.
+- **Corrections:** My first draft confused Governor Henry Ward with the Irrigation Director Henry T. S. Ward and overstated one conclusion. I fixed both before publishing.
+- **Candidates:** I considered the Solani Aqueduct and Wingspread, a lead-derived candidate. The Solani Aqueduct was dropped because its sources conflicted on dates and dimensions. Wingspread was dropped because it isn't South Asian or engineering-focused.
+- **Updated:** `state/publications.json` and `README.md`.
+- **Run log:** `logs/2026-12-06-run-bisokotuwa.md`.
+[2026-12-06T04:01:46-06:00] Claude exit status: 0

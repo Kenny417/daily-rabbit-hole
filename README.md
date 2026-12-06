@@ -22,3 +22,4 @@ Surprising stories behind overlooked science, history, technology, geography, ar
 - 2026-12-04 — [Four Ounces of Brass: The Pocket Stove That Rewrote the Polar Kitchen](posts/2026/12/2026-12-04-primus-stove-polar-kitchen.md)
 - 2026-12-04 — [The Mask That Hid a Mourner: Inside Tahiti's Chief Mourner Costume](posts/2026/12/2026-12-04-tahitian-mourner-costume.md)
 - 2026-12-05 — [Cast in Boston: How a Type Foundry Redrew the Cherokee Alphabet](posts/2026/12/2026-12-05-cherokee-phoenix-boston-type.md)
+- 2026-12-06 — [The Valve Pit Without Valves: Sri Lanka's Reservoir Wells and an Engineer's Confident Guess](posts/2026/12/2026-12-06-bisokotuwa-valve-pit-sri-lanka.md)
