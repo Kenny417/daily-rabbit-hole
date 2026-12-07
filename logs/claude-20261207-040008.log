@@ -1,0 +1,13 @@
+**PUBLISHED**: `posts/2026/12/2026-12-07-vietnamese-lacquer-painting-sanded-reveal.md`
+
+The article is "Painting by Subtraction: How Hanoi's Art School Turned Furniture Varnish into a Fine Art". It is in the art category and the southeast-asia region, as the seed assigned. It covers the 1927 lacquer studio at the École des Beaux-Arts de l'Indochine and the sơn mài technique. It also covers the artist-versus-artisan dispute and Nguyễn Gia Trí.
+
+`npm run check` passes with 18 posts, 18 index records and 0 warnings.
+
+I also updated `state/publications.json` and `README.md`, and wrote the run log at `logs/2026-12-07-run-log.md`.
+
+The sourcing is thinner than I'd like:
+- **Sources:** The article cites three sources: the National Gallery Singapore essay, Vietcetera and MoMA's *post*. Several details rest on the Singapore essay alone. The article attributes them to it rather than stating them flatly.
+- **Blocked sources:** The Heidelberg *Transcultural Studies* paper was blocked by bot protection and fetch-source returned an HTML page. I inspected no PDFs, and the log records that.
+- **Lead-derived candidate:** I did not build a real one. The leads were off-category and I only followed them briefly, as the log says.
+[2026-12-07T04:02:16-06:00] Claude exit status: 0

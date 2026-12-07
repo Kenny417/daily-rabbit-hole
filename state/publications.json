@@ -168,5 +168,15 @@
     "tags": ["irrigation", "sri-lanka", "history-of-engineering", "colonial-science"],
     "category": "engineering",
     "region": "south-asia"
+  },
+  {
+    "date": "2026-12-07",
+    "slug": "vietnamese-lacquer-painting-sanded-reveal",
+    "title": "Painting by Subtraction: How Hanoi's Art School Turned Furniture Varnish into a Fine Art",
+    "topic": "Vietnamese sơn mài lacquer painting: 1927 lacquer studio at the École des Beaux-Arts de l'Indochine, Đinh Văn Thành, sanding technique, artist/artisan debate, Nguyễn Gia Trí",
+    "path": "posts/2026/12/2026-12-07-vietnamese-lacquer-painting-sanded-reveal.md",
+    "tags": ["lacquer", "vietnam", "colonial-art-schools", "painting-techniques"],
+    "category": "art",
+    "region": "southeast-asia"
   }
 ]
