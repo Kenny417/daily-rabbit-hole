@@ -1,0 +1,10 @@
+**PUBLISHED**: `posts/2026/12/2026-12-09-inuit-snow-goggles-slit-optics.md`, "A Slit in a Block of Wood: The Optics Hidden in Inuit Snow Goggles". `npm run check` passed with 20 posts, 20 index records and 0 warnings.
+
+- **Assignment:** the seed gave everyday-objects and polar-oceans, and the article uses both.
+- **Main source:** Mogens Norn's 1996 study of 59 museum pairs of snow goggles. I downloaded the PDF and read its methods, analysis and discussion sections and two of its tables. I did not read the descriptions of goggle types E to K in full.
+- **Other sources:** Parks Canada, Royal Museums Greenwich, the Science Museum Group and *Canada's History*. That makes five sources. The Smithsonian page returned 403, and two Canadian Museum of History pages were unusable.
+- **Qualifications in the article:** the 2–8% light-transmission figure is Norn's geometric estimate, not a measurement. His threefold acuity gain comes from model experiments on a few specimens. The 1878 and 1891–92 expedition examples are attributed to Norn's table, since I didn't check the originals.
+- **Weak candidate comparison:** the lead-derived candidate (Merit's wig, tomb TT8) was dropped on region grounds after reading only the hook text, so it was never properly compared with the others. The run log says so.
+
+I also added the post to `state/publications.json` and `README.md`, and wrote the run log at `logs/2026-12-09-run-inuit-snow-goggles.md`. I ran no Git commands.
+[2026-12-09T04:02:09-06:00] Claude exit status: 0

@@ -24,3 +24,5 @@ Surprising stories behind overlooked science, history, technology, geography, ar
 - 2026-12-05 — [Cast in Boston: How a Type Foundry Redrew the Cherokee Alphabet](posts/2026/12/2026-12-05-cherokee-phoenix-boston-type.md)
 - 2026-12-06 — [The Valve Pit Without Valves: Sri Lanka's Reservoir Wells and an Engineer's Confident Guess](posts/2026/12/2026-12-06-bisokotuwa-valve-pit-sri-lanka.md)
 - 2026-12-07 — [Painting by Subtraction: How Hanoi's Art School Turned Furniture Varnish into a Fine Art](posts/2026/12/2026-12-07-vietnamese-lacquer-painting-sanded-reveal.md)
+- 2026-12-08 — [The Frog That Outlived Its Own Obituary: Israel's Hula Painted Frog](posts/2026/12/2026-12-08-hula-painted-frog-living-fossil.md)
+- 2026-12-09 — [A Slit in a Block of Wood: The Optics Hidden in Inuit Snow Goggles](posts/2026/12/2026-12-09-inuit-snow-goggles-slit-optics.md)

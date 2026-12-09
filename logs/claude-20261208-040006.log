@@ -1,0 +1,10 @@
+**PUBLISHED**: `posts/2026/12/2026-12-08-hula-painted-frog-living-fossil.md`
+
+The article is "The Frog That Outlived Its Own Obituary: Israel's Hula Painted Frog". Its category is nature and its region is North Africa and the Middle East, matching today's seed. `npm run check` passed with 0 warnings.
+
+- **Topic:** The frog was declared extinct in 1996 and rediscovered in 2011. A 2013 paper then showed it is the last living member of *Latonia*, a genus otherwise known only from fossils.
+- **Sources:** I read the full 2013 *Nature Communications* paper through `pdftotext`. I also read a Scientific American account of the rediscovery and a Bar-Ilan University page on the drainage of the Hula Valley. Britannica returned a 403 and was not used.
+- **Uncertainties:** Sources disagree on the drainage end date, so the article cites Bar-Ilan's 1957 date. The population figure is attributed as an estimate. The cause of the frog's long non-detection is left open.
+- **Weak spot:** None of the seed's random leads produced a usable nature candidate. The lead-derived one (the Malta Pavilion) was a dead end, which the run log records.
+- **Files updated:** `state/publications.json`, `README.md`, and the run log `logs/2026-12-08-run-hula-painted-frog.md`.
+[2026-12-08T04:02:07-06:00] Claude exit status: 0

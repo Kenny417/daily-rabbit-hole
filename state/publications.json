@@ -178,5 +178,25 @@
     "tags": ["lacquer", "vietnam", "colonial-art-schools", "painting-techniques"],
     "category": "art",
     "region": "southeast-asia"
+  },
+  {
+    "date": "2026-12-08",
+    "slug": "hula-painted-frog-living-fossil",
+    "title": "The Frog That Outlived Its Own Obituary: Israel's Hula Painted Frog",
+    "topic": "Hula painted frog (Latonia nigriventer): Hula Valley drainage, 1996 IUCN extinct listing, 2011 rediscovery, Biton et al. 2013 reclassification as living fossil",
+    "path": "posts/2026/12/2026-12-08-hula-painted-frog-living-fossil.md",
+    "tags": ["amphibians", "extinction", "paleontology", "israel"],
+    "category": "nature",
+    "region": "north-africa-middle-east"
+  },
+  {
+    "date": "2026-12-09",
+    "slug": "inuit-snow-goggles-slit-optics",
+    "title": "A Slit in a Block of Wood: The Optics Hidden in Inuit Snow Goggles",
+    "topic": "Inuit slit snow goggles: Norn 1996 study of 59 museum pairs, eleven aperture types, estimated 2-8% light transmission, stenopeic-slit acuity gain, no fogging, museum records",
+    "path": "posts/2026/12/2026-12-09-inuit-snow-goggles-slit-optics.md",
+    "tags": ["snow-goggles", "inuit", "arctic", "vision-science"],
+    "category": "everyday-objects",
+    "region": "polar-oceans"
   }
 ]
