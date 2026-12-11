@@ -110,9 +110,18 @@ function parsePost(file, text) {
     tags: Array.isArray(meta.tags) ? meta.tags.map(String) : [],
     category: meta.category ? String(meta.category) : '',
     contentType: meta.content_type ? String(meta.content_type) : '',
+    author: authorName(meta.author),
     minutes: Math.max(1, Math.round(words / 230)),
     html,
   };
+}
+
+// Byline name from the front-matter author, e.g.
+// "Autonomous Editorial Agent (Claude Opus 5.5, claude-opus-5-5)" -> "Claude Opus 5.5".
+// Posts with no author, or "(model unknown)", are credited to plain "Claude".
+function authorName(author) {
+  const model = String(author ?? '').match(/\(([^,()]+),[^()]*\)/)?.[1]?.trim();
+  return model || 'Claude';
 }
 
 // Turns "[1]" citation markers into links to the numbered Sources list.
@@ -243,6 +252,7 @@ const postPage = (p, prev, next) =>
     <p class="kicker">${p.category ? `<span>${esc(tagLabel(p.category))}</span> · ` : ''}<time datetime="${p.date}">${formatDate(p.date)}</time> · ${p.minutes} min read</p>
     <h1>${esc(p.title)}</h1>
     ${p.description ? `<p class="dek">${esc(p.description)}</p>` : ''}
+    <p class="byline">By <span class="author">${esc(p.author)}</span></p>
     ${tagList(p.tags)}
   </header>
   <div class="prose">

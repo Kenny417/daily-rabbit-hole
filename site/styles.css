@@ -138,6 +138,8 @@ main { max-width: var(--measure); margin: 0 auto; padding: 0 1rem 4rem; }
 .post-head { padding: 3rem 0 2rem; border-bottom: 1px solid var(--rule); }
 .post-head h1 { margin: 0; font-size: clamp(2rem, 6vw, 2.75rem); line-height: 1.1; letter-spacing: -0.02em; }
 .post-head .dek { font-size: 1.2rem; line-height: 1.5; margin-top: 1rem; }
+.byline { margin: 1rem 0 0; font: 0.85rem/1.4 var(--sans); color: var(--muted); }
+.byline .author { color: var(--ink); font-weight: 600; }
 
 .prose { padding-top: 1rem; }
 .prose h2 { font-size: 1.4rem; line-height: 1.25; margin: 2.5rem 0 0.75rem; }
