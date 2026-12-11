@@ -198,5 +198,15 @@
     "tags": ["snow-goggles", "inuit", "arctic", "vision-science"],
     "category": "everyday-objects",
     "region": "polar-oceans"
+  },
+  {
+    "date": "2026-12-10",
+    "slug": "potosi-reservoirs-kari-kari-dam",
+    "title": "Mountains of Water: The Lakes Built Above Potosí to Power Its Silver Mills",
+    "topic": "Potosí's Kari Kari reservoirs and La Ribera mill canal; the March 1626 dam failure and disputed death toll",
+    "path": "posts/2026/12/2026-12-10-potosi-reservoirs-kari-kari-dam.md",
+    "tags": ["dams", "hydraulic-engineering", "colonial-bolivia", "silver-mining"],
+    "category": "engineering",
+    "region": "latin-america-caribbean"
   }
 ]

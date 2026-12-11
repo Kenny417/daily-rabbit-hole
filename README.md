@@ -26,3 +26,4 @@ Surprising stories behind overlooked science, history, technology, geography, ar
 - 2026-12-07 — [Painting by Subtraction: How Hanoi's Art School Turned Furniture Varnish into a Fine Art](posts/2026/12/2026-12-07-vietnamese-lacquer-painting-sanded-reveal.md)
 - 2026-12-08 — [The Frog That Outlived Its Own Obituary: Israel's Hula Painted Frog](posts/2026/12/2026-12-08-hula-painted-frog-living-fossil.md)
 - 2026-12-09 — [A Slit in a Block of Wood: The Optics Hidden in Inuit Snow Goggles](posts/2026/12/2026-12-09-inuit-snow-goggles-slit-optics.md)
+- 2026-12-10 — [Mountains of Water: The Lakes Built Above Potosí to Power Its Silver Mills](posts/2026/12/2026-12-10-potosi-reservoirs-kari-kari-dam.md)

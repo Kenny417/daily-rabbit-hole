@@ -1,0 +1,13 @@
+**PUBLISHED**: `posts/2026/12/2026-12-10-potosi-reservoirs-kari-kari-dam.md`
+
+The article is "Mountains of Water: The Lakes Built Above Potosí to Power Its Silver Mills". It covers the Kari Kari reservoirs, the La Ribera mill canal and the March 1626 dam failure. The category is engineering and the region is latin-america-caribbean, as the seed assigned. `npm run check` passed.
+
+- **Sources:** I read four: the Origins essay by Kris Lane, an Osaka University paper (a 28-page PDF with a text layer, so no OCR; I read about 10 pages), a Correo del Sur feature, and Wikipedia's page on the flood. Only the Osaka paper is institutional, and I consulted no primary records.
+- **What I couldn't open:** Gioda et al. 2002, the Aguilar dissertation and several other sources returned 403 or connection errors. The log lists nine inaccessible sources.
+- **Disputed facts in the article:** The death toll is given as 350 known dead against 2,000–4,000, and the article presents it as unsettled. One source dates the disaster to 1623 rather than 1626, and the article says so. Lake counts and labour figures also vary by source.
+- **Cut for weak support:** I dropped three claims I couldn't verify: that the reservoirs are still in use, a mercury tonnage figure, and a 95% mill-loss figure.
+- **Candidates:** I weighed three. The Nasca puquios, from the assigned region, were rejected as too thinly sourced. The lead-derived candidate, the Australian 25-pounder gun, was only considered, not researched.
+- **Overlap to be aware of:** This is the second colonial Latin American water-engineering piece in a week, after the Mexico City Desagüe article on 2026-12-03. The topics are distinct (drainage versus power supply), but they are related.
+
+The state index and README are updated. The run log is `logs/2026-12-10-run-potosi-reservoirs.md`.
+[2026-12-10T04:02:23-06:00] Claude exit status: 0
