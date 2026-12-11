@@ -208,5 +208,15 @@
     "tags": ["dams", "hydraulic-engineering", "colonial-bolivia", "silver-mining"],
     "category": "engineering",
     "region": "latin-america-caribbean"
+  },
+  {
+    "date": "2026-12-11",
+    "slug": "lusi-mud-volcano-java",
+    "title": "The Rice Field That Never Stopped Erupting: Java's Lusi Mud and the Argument Over Who Started It",
+    "topic": "Lusi mud eruption (Sidoarjo, East Java, since 29 May 2006): scale and displacement, drilling-kick vs Yogyakarta-earthquake trigger dispute, Mazzini's volcanic-connection argument",
+    "path": "posts/2026/12/2026-12-11-lusi-mud-volcano-java.md",
+    "tags": ["geology", "mud-volcanoes", "indonesia", "disaster-science"],
+    "category": "geography",
+    "region": "southeast-asia"
   }
 ]

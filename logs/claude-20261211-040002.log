@@ -1,0 +1,11 @@
+PUBLISHED: `posts/2026/12/2026-12-11-lusi-mud-volcano-java.md`, "The Rice Field That Never Stopped Erupting: Java's Lusi Mud and the Argument Over Who Started It". `npm run check` passed with 0 warnings.
+
+- **Assignment:** the seed assigned geography and southeast-asia, and the article fits both. The seed log is `logs/2026-12-11-seed-040006.md`.
+- **Topic:** the Lusi mud eruption in East Java, which began on 29 May 2006. Geologists still disagree on whether a gas-well drilling accident or the Yogyakarta earthquake two days earlier triggered it.
+- **Sourcing:** the article rests on four institutional sources: Berkeley (2010), Newcastle (2015), Davies and Manga (2017), and NASA (2019). I read none of the peer-reviewed papers. Both PDF downloads failed with HTTP 403, the Plymouth portal also returned 403, and the Nature news page redirected to a login. Claims about those papers are attributed to the summaries I did read.
+- **Conflicting figures:** displacement counts (30,000 to 60,000) and the earthquake's distance (250 to 280 km) differ between sources. The article presents them as ranges.
+- **Candidates:** I only researched Lusi. The other two candidates, the Tonlé Sap flow reversal and the 1941 orange-breasted bunting introduction to Oahu (lead-derived), were rejected on judgment, not source checks.
+- **Source titles:** the source list uses descriptive titles, not verbatim headlines, for pages whose exact titles I didn't confirm.
+
+I also updated `state/publications.json` and `README.md` and wrote the run log at `logs/2026-12-11-run-lusi.md`. I ran no Git commands.
+[2026-12-11T04:01:39-06:00] Claude exit status: 0
