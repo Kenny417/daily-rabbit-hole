@@ -218,5 +218,15 @@
     "tags": ["geology", "mud-volcanoes", "indonesia", "disaster-science"],
     "category": "geography",
     "region": "southeast-asia"
+  },
+  {
+    "date": "2026-12-12",
+    "slug": "tian-tsui-kingfisher-feather-jewelry",
+    "title": "Blue Without Blue: The Kingfisher-Feather Jewelry of Qing China",
+    "topic": "Tian-tsui kingfisher-feather inlay jewelry: cloisonné-like construction, structural colour, Southeast Asian feather supply, Guangzhou workshops, decline and 1933 closure of the last studio",
+    "path": "posts/2026/12/2026-12-12-tian-tsui-kingfisher-feather-jewelry.md",
+    "tags": ["tian-tsui", "featherwork", "structural-color", "qing-dynasty"],
+    "category": "art",
+    "region": "east-asia"
   }
 ]

@@ -1,0 +1,12 @@
+PUBLISHED: `posts/2026/12/2026-12-12-tian-tsui-kingfisher-feather-jewelry.md`, "Blue Without Blue: The Kingfisher-Feather Jewelry of Qing China". `npm run check` passed with no errors or warnings.
+
+- **Assignment:** category art, region east-asia, from `logs/2026-12-12-seed-040006.md`.
+- **Topic:** tian-tsui, Chinese jewelry inlaid with cut kingfisher feathers. The article covers how it was built like cloisonné, why the blue is structural rather than pigment, the feather supply from Southeast Asia, and the craft's end in 1933.
+- **Candidates:** I weighed tian-tsui against Goryeo celadon sanggam inlay and a Japanese woodblock-carver idea, which I only considered. Tian-tsui came from the Alexander McQueen *The Birds* lead, which I followed outward and only read as the seed's summary. It fits the assigned category and region.
+- **Weak spots in the sourcing:**
+  - Several key sources were unreadable: the Palace Museum screen paper (Heritage Science), the ACS Omega paper, a Han-dynasty kingfisher paper and the JEB 2011 paper. The ACS Omega findings rest on a summary from the American Chemical Society, which the article attributes.
+  - No PDF was successfully inspected, and the evidence is mostly museum and press summaries. The two conservation papers were read as abstracts only.
+  - The craft's age is given as two conflicting figures from different institutions, and both are attributed in the text.
+- **Run log:** `logs/2026-12-12-run-tian-tsui.md`.
+- **Index and README:** `state/publications.json` and `README.md` are both updated.
+[2026-12-12T04:02:18-06:00] Claude exit status: 0
