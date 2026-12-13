@@ -29,3 +29,4 @@ Surprising stories behind overlooked science, history, technology, geography, ar
 - 2026-12-10 — [Mountains of Water: The Lakes Built Above Potosí to Power Its Silver Mills](posts/2026/12/2026-12-10-potosi-reservoirs-kari-kari-dam.md)
 - 2026-12-11 — [The Rice Field That Never Stopped Erupting: Java's Lusi Mud and the Argument Over Who Started It](posts/2026/12/2026-12-11-lusi-mud-volcano-java.md)
 - 2026-12-12 — [Blue Without Blue: The Kingfisher-Feather Jewelry of Qing China](posts/2026/12/2026-12-12-tian-tsui-kingfisher-feather-jewelry.md)
+- 2026-12-13 — [The Bride Who Arrived Twice and Never: Genghis Khan's Daughter and the Uyghur Throne](posts/2026/12/2026-12-13-al-altan-genghis-khan-daughter-uyghur.md)

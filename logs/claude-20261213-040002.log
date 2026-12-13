@@ -1,0 +1,15 @@
+**PUBLISHED**: `posts/2026/12/2026-12-13-al-altan-genghis-khan-daughter-uyghur.md`
+
+**Title:** "The Bride Who Arrived Twice and Never: Genghis Khan's Daughter and the Uyghur Throne" (category: history, region: central-asia-caucasus).
+
+**Topic:** Al-Altan, Genghis Khan's daughter promised to the Uyghur ruler Barchuq. The sources disagree on whether she married him. De Rachewiltz's *Secret History* §238 says Genghis gave her to him in marriage. Juvaini (Boyle translation) says she died before she reached him. Carpini, in Dawson's translation, describes an unnamed "mistress of the Emperor" executed for poisoning. The article says the link between that woman and Al-Altan is uncertain.
+
+**Limits of the research:**
+- The claims about the poisoning, the execution and the Möngke faction rest on Wikipedia's summary of Broadbridge, so the article attributes them to that summary.
+- I could not read Broadbridge's book, Rashid al-Din, the *Yuan shi* or Rubruck directly. The last two are reported only through Boyle's footnote.
+- Wikipedia's Al-Altan article says the *Secret History* mentions no marriage, but the text I read does. I followed the text.
+
+I updated `state/publications.json` and the README, and wrote the run log at `logs/2026-12-13-run-al-altan.md`. `npm run check` passed with 24 posts, 24 index records and no warnings.
+
+One chained `cd && grep` command was denied by permissions. I reran the searches as separate commands with absolute paths.
+[2026-12-13T04:04:09-06:00] Claude exit status: 0
