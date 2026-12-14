@@ -238,5 +238,15 @@
     "tags": ["mongol-empire", "uyghurs", "historiography", "dynastic-marriage"],
     "category": "history",
     "region": "central-asia-caucasus"
+  },
+  {
+    "date": "2026-12-14",
+    "slug": "banaba-island-shipped-away",
+    "title": "The Island That Was Shipped to Farms: Banaba and the Phosphate Rock Beneath It",
+    "topic": "Banaba (Ocean Island) phosphate mining 1900-1979, relocation of Banabans to Rabi (Fiji), Tito v Waddell (No 2) [1977], Tauan Banaba return movement",
+    "path": "posts/2026/12/2026-12-14-banaba-island-shipped-away.md",
+    "tags": ["phosphate-mining", "banaba", "colonial-pacific", "displacement"],
+    "category": "geography",
+    "region": "oceania-pacific"
   }
 ]

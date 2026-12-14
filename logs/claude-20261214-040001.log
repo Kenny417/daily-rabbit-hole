@@ -1,0 +1,15 @@
+**PUBLISHED**: `posts/2026/12/2026-12-14-banaba-island-shipped-away.md`
+
+"The Island That Was Shipped to Farms: Banaba and the Phosphate Rock Beneath It" fits today's seed (geography, oceania-pacific). `npm run check` passes. It covers phosphate mining on Banaba (Ocean Island), the Banabans' relocation to Rabi in Fiji, and the 1977 London court ruling.
+
+- **Index and README:** I added today's record to `state/publications.json` and a new line to the README Articles list. The run log is `logs/2026-12-14-run-banaba.md`.
+- **Candidates:** Banaba was chosen over Marshall Islands stick charts. A third, lead-derived candidate (Indian cassava mosaic virus) was dropped.
+- **Sources:** I read one scholarly chapter in full (Kempf, ANU Press) and used five web pages for the rest.
+- **Weak spots:**
+  - The ~90% stripped and 21–22 million ton figures come from news and reference pages, and the article hedges them.
+  - The court ruling rests on a Wikipedia summary of the judgment, not the law report.
+  - Two citations are Wikipedia.
+  - Teaiwa's book, the law report, and the Austlii PDF (HTTP 403) were not read.
+
+I ran no Git commands.
+[2026-12-14T04:02:06-06:00] Claude exit status: 0
