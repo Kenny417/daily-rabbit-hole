@@ -248,5 +248,15 @@
     "tags": ["phosphate-mining", "banaba", "colonial-pacific", "displacement"],
     "category": "geography",
     "region": "oceania-pacific"
+  },
+  {
+    "date": "2026-12-15",
+    "slug": "burmese-hand-dug-oil-wells",
+    "title": "Blindfolded at the Bottom: The Hand-Dug Oil Wells of Yenangyaung",
+    "topic": "Hand-dug oil wells of Twingoung/Yenangyaung, Burma: Noetling 1888 survey, 310-ft depth limit and anticline-shaped field, blindfolded gas-filled descents, hereditary ownership, later helmet/air-pump adaptations",
+    "path": "posts/2026/12/2026-12-15-burmese-hand-dug-oil-wells.md",
+    "tags": ["petroleum", "myanmar", "history-of-technology", "geology"],
+    "category": "technology",
+    "region": "southeast-asia"
   }
 ]

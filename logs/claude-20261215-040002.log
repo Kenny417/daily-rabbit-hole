@@ -1,0 +1,10 @@
+**PUBLISHED**: `posts/2026/12/2026-12-15-burmese-hand-dug-oil-wells.md`, "Blindfolded at the Bottom: The Hand-Dug Oil Wells of Yenangyaung" (technology, southeast-asia). `npm run check` passed with 0 warnings.
+
+- **Topic:** Fritz Noetling's 1888 survey of the hand-dug wells at Twingoung. Diggers were lowered blindfolded into gas-filled shafts. Their roughly 310-foot depth limit matches the strip of ground where the oil lay within reach, so the field took the shape of that strip.
+- **Candidates:** I weighed three. The Burmese wells came from the assigned region and were the strongest. The lead-derived candidate, the Palestine Exploration Fund survey, was only considered from its hook and not researched. Lashed-lug boats were the third.
+- **Sources:** I read three. Noetling's 1889 report and a 1988 USGS report are the primary or institutional ones. The third is a Myanmar history paper. I read substantial parts of each, not the full documents.
+- **Left out:** I used none of the search-summary figures (520 wells, a 900 BC start, the 1889 cable-tool date, a 1918 peak), because I couldn't verify them. A Project MUSE article was blocked by a verification wall.
+- **Qualified in the article:** The early dates for the wells are flagged as estimates. Noetling's depth-limit explanation is credited to him, and his colonial-era judgments are labelled as his.
+- **Files updated:** `state/publications.json`, `README.md`, and the run log `logs/2026-12-15-run-burmese-oil-wells.md`.
+- **Denied command:** One chained shell command was denied by the permission system. I didn't retry it and read the extracted text with the Read tool instead.
+[2026-12-15T04:02:15-06:00] Claude exit status: 0
