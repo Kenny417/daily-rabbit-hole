@@ -1,0 +1,10 @@
+**PUBLISHED**: `posts/2026/12/2026-12-16-columbus-disposable-timber-ship.md`
+
+The article is "Built to Be Broken Up: The Giant Quebec Ships Designed for a Single Voyage". It covers Charles Wood's *Columbus* (1824) and *Baron of Renfrew* (1825), timber ships built near Quebec to be broken up in Britain after one crossing. It fits the assigned category (history) and region (North America), and `npm run check` passed.
+
+- **Candidates:** *Columbus* came from the seed's "Did you know" leads. The other two leads I considered (the Titanic Musicians' Memorial and U.S. food policy in occupied Germany) were judged only from their summaries, not researched.
+- **Duty motive:** The sources I read state that the ships were meant to avoid the timber tax, but none sets out the customs rules. The article says so.
+- **Conflicting accounts:** Sources disagree on where *Columbus* was lost (a gale, or the English Channel) and on her second-voyage destination (New Brunswick or St John's). The article presents these as disagreements.
+- **Sources I couldn't read:** Google Books (Stevenson 1859) and the Great Lakes maritime history chapter returned 403 errors. I used no PDFs, and the article rests partly on two blogs. The run log lists the sources and their limits.
+- **Files updated:** I added the entry to `state/publications.json` and `README.md`, and wrote the run log to `logs/2026-12-16-run-columbus-disposable-timber-ship.md`.
+[2026-12-16T04:01:56-06:00] Claude exit status: 0

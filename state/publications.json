@@ -258,5 +258,15 @@
     "tags": ["petroleum", "myanmar", "history-of-technology", "geology"],
     "category": "technology",
     "region": "southeast-asia"
+  },
+  {
+    "date": "2026-12-16",
+    "slug": "columbus-disposable-timber-ship",
+    "title": "Built to Be Broken Up: The Giant Quebec Ships Designed for a Single Voyage",
+    "topic": "Charles Wood's disposable timber ships Columbus (1824) and Baron of Renfrew (1825) built near Quebec: raft-ship scheme, timber-duty rationale, conflicting accounts of Columbus's loss",
+    "path": "posts/2026/12/2026-12-16-columbus-disposable-timber-ship.md",
+    "tags": ["shipbuilding", "timber-trade", "british-north-america", "economic-history"],
+    "category": "history",
+    "region": "north-america"
   }
 ]
