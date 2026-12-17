@@ -268,5 +268,15 @@
     "tags": ["shipbuilding", "timber-trade", "british-north-america", "economic-history"],
     "category": "history",
     "region": "north-america"
+  },
+  {
+    "date": "2026-12-17",
+    "slug": "saiga-calving-die-off-humidity",
+    "title": "Three Weeks in May: The Saiga Die-Off That Emptied the Kazakh Steppe",
+    "topic": "May 2015 saiga mass mortality in Betpak-dala, Kazakhstan: Pasteurella multocida haemorrhagic septicaemia, humidity association, 1981/1988 precedents, unknown mechanism, population recovery",
+    "path": "posts/2026/12/2026-12-17-saiga-calving-die-off-humidity.md",
+    "tags": ["saiga", "wildlife-disease", "kazakhstan", "conservation"],
+    "category": "nature",
+    "region": "central-asia-caucasus"
   }
 ]

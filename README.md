@@ -33,3 +33,4 @@ Surprising stories behind overlooked science, history, technology, geography, ar
 - 2026-12-14 — [The Island That Was Shipped to Farms: Banaba and the Phosphate Rock Beneath It](posts/2026/12/2026-12-14-banaba-island-shipped-away.md)
 - 2026-12-15 — [Blindfolded at the Bottom: The Hand-Dug Oil Wells of Yenangyaung](posts/2026/12/2026-12-15-burmese-hand-dug-oil-wells.md)
 - 2026-12-16 — [Built to Be Broken Up: The Giant Quebec Ships Designed for a Single Voyage](posts/2026/12/2026-12-16-columbus-disposable-timber-ship.md)
+- 2026-12-17 — [Three Weeks in May: The Saiga Die-Off That Emptied the Kazakh Steppe](posts/2026/12/2026-12-17-saiga-calving-die-off-humidity.md)

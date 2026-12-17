@@ -1,0 +1,19 @@
+PUBLISHED: `posts/2026/12/2026-12-17-saiga-calving-die-off-humidity.md`, "Three Weeks in May: The Saiga Die-Off That Emptied the Kazakh Steppe". `npm run check` passed with no errors or warnings.
+
+- **Assignment:** The seed gave category nature and region central-asia-caucasus, and the article meets both.
+- **Topic:** The May 2015 die-off of about 200,000 saiga antelopes in Kazakhstan. It was caused by a bacterium most of the animals already carried. The article presents the humidity link and the 1981 and 1988 precedents as correlational, and says the mechanism is still unknown.
+- **Candidates:** I weighed four.
+  - The saiga die-off was the one chosen.
+  - The wild apple forests of the Tien Shan were set aside as too well covered.
+  - The 1900 English beer poisoning came from the seed's random leads. I rejected it because it isn't a nature topic.
+  - Allen Butler Talcott, another lead, had too thin a source base.
+- **Sources:** The article cites four.
+  - The Kock et al. 2018 paper in *Science Advances*. I read about 95% of its full text. The last ~4,800 characters were not read.
+  - A Cornell news release.
+  - A Phys.org report on the 2016 survey.
+  - An Astana Times piece on the 2026 census. The article flags it as a press report.
+- **Editing:** In my edit pass I cut five claims I couldn't support, such as scene-setting about rangers finding dead animals.
+- **Files updated:** `state/publications.json`, `README.md`, and the run log at `logs/2026-12-17-run-saiga.md`. The seed log is `logs/2026-12-17-seed-040006.md`.
+
+I ran no Git commands.
+[2026-12-17T04:02:01-06:00] Claude exit status: 0
