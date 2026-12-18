@@ -278,5 +278,15 @@
     "tags": ["saiga", "wildlife-disease", "kazakhstan", "conservation"],
     "category": "nature",
     "region": "central-asia-caucasus"
+  },
+  {
+    "date": "2026-12-18",
+    "slug": "sugar-cube-dacice-privilege",
+    "title": "Sugar by the Piece: The Moravian Refinery That Invented the Cube and Went Under",
+    "topic": "Sugar cube: Jakob Christoph Rad at Dačice refinery, 1843 imperial privilege, wife's-finger story, later Langen/Tate and Adant processes",
+    "path": "posts/2026/12/2026-12-18-sugar-cube-dacice-privilege.md",
+    "tags": ["sugar", "history-of-technology", "moravia", "industrial-history"],
+    "category": "everyday-objects",
+    "region": "europe"
   }
 ]

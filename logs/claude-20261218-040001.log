@@ -1,0 +1,9 @@
+PUBLISHED: `posts/2026/12/2026-12-18-sugar-cube-dacice-privilege.md`, "Sugar by the Piece: The Moravian Refinery That Invented the Cube and Went Under". `npm run check` passed with 0 warnings.
+
+- **Assignment:** The seed gave everyday-objects and Europe. I chose the sugar cube over a lead-derived candidate about the WWII ball-bearing runs from Sweden. The runs rested on weak sources in a quick search and fit the category less well.
+- **Content:** The article covers Jakob Christoph Rad's press at the Dačice refinery, his imperial privilege of 23 January 1843, and how the cube was later reinvented. The later processes were Langen's, taken up by Tate, and then Adant's.
+- **Hedged claims:** The wife's cut-finger story is attributed as tradition. The 1843 grant is called a "privilege," following the German patent office.
+- **Source limits:** The Goethe-Institut and Saveur pages returned 403, so I didn't use them. The page-fetch tool returned summaries, not full text. The Langen/Tate/Adant dates come from Wikipedia and Tate & Lyle, not from the underlying histories. I inspected no PDFs.
+
+I also updated `state/publications.json` and `README.md`. The run log is `logs/2026-12-18-run-sugar-cube.md`.
+[2026-12-18T04:01:47-06:00] Claude exit status: 0
