@@ -288,5 +288,15 @@
     "tags": ["sugar", "history-of-technology", "moravia", "industrial-history"],
     "category": "everyday-objects",
     "region": "europe"
+  },
+  {
+    "date": "2026-12-19",
+    "slug": "okinotorishima-concrete-island",
+    "title": "Armoured Against the Sea: Okinotorishima, the Reef Japan Keeps Above Water",
+    "topic": "Okinotorishima: Japan's reef-island claim, 1987 concrete/titanium-mesh protection works, Article 121(3) UNCLOS dispute with China and Korea, and the 2016 South China Sea award's interpretation",
+    "path": "posts/2026/12/2026-12-19-okinotorishima-concrete-island.md",
+    "tags": ["law-of-the-sea", "okinotorishima", "japan", "coastal-engineering"],
+    "category": "geography",
+    "region": "east-asia"
   }
 ]

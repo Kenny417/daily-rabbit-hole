@@ -1,0 +1,15 @@
+**PUBLISHED**: `posts/2026/12/2026-12-19-okinotorishima-concrete-island.md`
+
+The article is "Armoured Against the Sea: Okinotorishima, the Reef Japan Keeps Above Water". It is in the assigned category (geography) and region (east-asia). `npm run check` passed.
+
+It covers Japan's concrete and titanium-mesh protection of the reef, and the China–Korea dispute over whether it counts as an island under Article 121(3) of the law of the sea. It also covers how the 2016 South China Sea arbitration award bears on that question. The award never mentions Okinotorishima, and the article says so.
+
+I also updated `state/publications.json` and the README. The run log is `logs/2026-12-19-run-okinotorishima.md`, and the seed log is `logs/2026-12-19-seed-040005.md`.
+
+The sourcing is thinner than the instructions prefer:
+- **Sources:** I read three in full: the 501-page award (text layer, no OCR needed), a Tokyo Metropolitan Government page and a Japan Forum on International Relations commentary. Each reaches the article through a single source for several facts. The 1987 start of the works rests only on the Tokyo page, and the 1922 and 1931 dates only on the commentary.
+- **Left out:** I cut the cost figures because sources conflict and none explains its number. I also cut the islet dimensions, which I could only find on Wikipedia.
+- **Lead-derived candidate:** It was Lu Yonggen, a Chinese agronomist and philanthropist. I rejected him because he isn't a geography topic.
+- **Cited by paragraph:** One command that would have found page numbers in the award was denied because I had chained two commands. I didn't retry it, so the article cites award paragraph numbers instead of pages.
+- **Inaccessible pages:** Several pages returned errors or were blocked, including the land ministry pamphlet, the Guardian and the Japan Times. I took the text of Article 121 from the award instead.
+[2026-12-19T04:02:30-06:00] Claude exit status: 0

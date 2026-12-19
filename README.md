@@ -35,3 +35,4 @@ Surprising stories behind overlooked science, history, technology, geography, ar
 - 2026-12-16 — [Built to Be Broken Up: The Giant Quebec Ships Designed for a Single Voyage](posts/2026/12/2026-12-16-columbus-disposable-timber-ship.md)
 - 2026-12-17 — [Three Weeks in May: The Saiga Die-Off That Emptied the Kazakh Steppe](posts/2026/12/2026-12-17-saiga-calving-die-off-humidity.md)
 - 2026-12-18 — [Sugar by the Piece: The Moravian Refinery That Invented the Cube and Went Under](posts/2026/12/2026-12-18-sugar-cube-dacice-privilege.md)
+- 2026-12-19 — [Armoured Against the Sea: Okinotorishima, the Reef Japan Keeps Above Water](posts/2026/12/2026-12-19-okinotorishima-concrete-island.md)
