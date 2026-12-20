@@ -298,5 +298,15 @@
     "tags": ["law-of-the-sea", "okinotorishima", "japan", "coastal-engineering"],
     "category": "geography",
     "region": "east-asia"
+  },
+  {
+    "date": "2026-12-20",
+    "slug": "telefon-hirmondo-budapest-telephone-newspaper",
+    "title": "The Newspaper You Listened To: Budapest's Telephone Herald",
+    "topic": "Telefon Hírmondó (Budapest, 1893): Puskás's wire-delivered news and music service, Popper's company, Denison's 1900 visit, conflicting dates and subscriber counts, absorption into radio",
+    "path": "posts/2026/12/2026-12-20-telefon-hirmondo-budapest-telephone-newspaper.md",
+    "tags": ["telephone", "media-history", "budapest", "wire-broadcasting"],
+    "category": "technology",
+    "region": "europe"
   }
 ]

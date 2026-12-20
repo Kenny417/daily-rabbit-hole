@@ -1,0 +1,10 @@
+PUBLISHED: `posts/2026/12/2026-12-20-telefon-hirmondo-budapest-telephone-newspaper.md`
+
+- **Article:** "The Newspaper You Listened To: Budapest's Telephone Herald." It covers the Telefon Hírmondó, the Budapest service that sent news, stock prices and opera to subscribers over wires from 1893. It fits the assigned technology category and Europe region.
+- **Sources:** The article cites three: Denison's 1901 first-hand account, a 2025 Hungarian conference paper (read in full as a PDF), and a Hungarian Electronic Library (MEK) history page.
+- **Conflicts kept in the text:** The sources disagree on the start date (15 or 16 February 1893) and on 1900 subscriber numbers (6,200 or 6,437). Where they conflict, the article attributes each figure to its source.
+- **Left out:** I dropped a 91,079 subscriber figure from Wikipedia that the MEK page contradicts. I also dropped the Italian and US offshoots.
+- **Not read:** Several sources were inaccessible (HathiTrust scans, web.archive.org, the Kittross PDF, one Hungarian patent-office page), so I didn't use them. The run log lists them.
+- **Candidates:** Besides the Telefon Hírmondó, I only considered the Prague pneumatic post, Edelcrantz's Swedish optical telegraph and a Wager Island lead, and researched none of them. I chose the Telefon Hírmondó on strength of sources.
+- **Housekeeping:** I updated `state/publications.json` and `README.md` and wrote the run log at `logs/2026-12-20-run-telefon-hirmondo.md`. `npm run check` passed with 0 warnings.
+[2026-12-20T04:02:13-06:00] Claude exit status: 0
