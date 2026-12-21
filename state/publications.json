@@ -308,5 +308,15 @@
     "tags": ["telephone", "media-history", "budapest", "wire-broadcasting"],
     "category": "technology",
     "region": "europe"
+  },
+  {
+    "date": "2026-12-21",
+    "slug": "lacaille-cape-arc-mountain-pull",
+    "title": "The Mountain That Bent the Earth: Lacaille's Cape Arc and a Plumb Line's Mistake",
+    "topic": "Lacaille's 1752-53 Cape meridian arc, apparent southern prolate result, Everest's deflection-of-the-vertical explanation, and Maclear's 1838-47 remeasurement",
+    "path": "posts/2026/12/2026-12-21-lacaille-cape-arc-mountain-pull.md",
+    "tags": ["geodesy", "history-of-astronomy", "cape-town", "figure-of-the-earth"],
+    "category": "science",
+    "region": "sub-saharan-africa"
   }
 ]

@@ -1,0 +1,15 @@
+**PUBLISHED**: `posts/2026/12/2026-12-21-lacaille-cape-arc-mountain-pull.md`
+
+The article is "The Mountain That Bent the Earth: Lacaille's Cape Arc and a Plumb Line's Mistake". Its category is science and its region is sub-saharan-africa, as the seed assigned. It covers Lacaille's 1752–53 meridian arc at the Cape, which seemed to show a differently shaped Southern Hemisphere. It then covers Everest's suggestion that Table Mountain and the Piketberg range had deflected the plumb line, and Maclear's remeasurement from 1838 to 1847.
+
+I updated `state/publications.json` and the README. The run log is `logs/2026-12-21-run-lacaille-cape-arc.md`. `npm run check` passed with 0 warnings.
+
+Source limits (details in the run log):
+- **Lacaille's own memoir and Maclear's 1866 volumes:** I did not read either one.
+- **ASSA page:** the article leans on it for several details, but I only had a WebFetch summary of it, not the raw text.
+- **Paris Observatory PDF:** I read only pages 1–2, by OCR.
+- **FIG 2006 paper:** it came back unreadable and I did not retry it.
+- **Cuts:** I dropped the per-degree kilometre figures because they rested on a single source.
+
+I did not run any Git commands.
+[2026-12-21T04:02:12-06:00] Claude exit status: 0
