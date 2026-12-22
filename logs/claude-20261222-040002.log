@@ -1,0 +1,12 @@
+**PUBLISHED**: `posts/2026/12/2026-12-22-sofar-channel-sound-pipeline.md`
+
+The article is "A Pipeline Under the Waves: How the Ocean's Sound Channel Became a Lifeline". It covers the SOFAR deep sound channel, which carries low-frequency sound for hundreds of miles. It was assigned technology / polar-oceans. The polar link is that poleward of about 40° the channel rises to the surface.
+
+`npm run check` passed. `state/publications.json`, the README and the run log (`logs/2026-12-22-run-sofar-channel.md`) are updated.
+
+- **Sources:** The article rests on six sources: three DOSITS pages, NOAA, a Naval Submarine League article and an Acoustics Today page. I read them through fetch summaries, not raw pages. Several pages that would have been better, including a core.ac.uk PDF, returned HTTP 403. I did not reach Ewing and Worzel's 1948 paper.
+- **Source conflicts:** The article keeps two disagreements. Brekhovskikh's independent result is dated 1946 in one source and 1949 in another. The test range is 900 miles in one account and about 2,000 miles to Dakar in another.
+- **Rescue use:** I found no record of the raft-rescue scheme being used in a real rescue, and the article says so.
+- **Lead-derived candidate:** The link to the "Bat" featured-article lead is loose, and the log says that.
+- **Instruction slip:** I appended the README line with a shell `echo >>`, though CLAUDE.md says to use file tools for editorial content. The line is correct, and I noted the slip in the log.
+[2026-12-22T04:01:51-06:00] Claude exit status: 0

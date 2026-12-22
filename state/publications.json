@@ -318,5 +318,15 @@
     "tags": ["geodesy", "history-of-astronomy", "cape-town", "figure-of-the-earth"],
     "category": "science",
     "region": "sub-saharan-africa"
+  },
+  {
+    "date": "2026-12-22",
+    "slug": "sofar-channel-sound-pipeline",
+    "title": "A Pipeline Under the Waves: How the Ocean's Sound Channel Became a Lifeline",
+    "topic": "SOFAR deep sound channel: Ewing and Worzel 1944 Saluda tests, raft-rescue concept, Brekhovskikh's independent result (1946 vs 1949), SOSUS, and the channel's shift to the surface at high latitudes",
+    "path": "posts/2026/12/2026-12-22-sofar-channel-sound-pipeline.md",
+    "tags": ["underwater-acoustics", "oceanography", "sofar", "history-of-technology"],
+    "category": "technology",
+    "region": "polar-oceans"
   }
 ]
