@@ -1,0 +1,17 @@
+PUBLISHED: `posts/2026/12/2026-12-23-chowdhuri-bose-himalayan-photographic-plates.md`
+
+**Title:** "Plates in the Clouds: The Himalayan Experiment That Drafted a Method Others Finished"
+
+**Assignment:** science, south-asia, from the seed in `logs/2026-12-23-seed-040006.md`.
+
+**Topic:** Bibha Chowdhuri and D. M. Bose left photographic plates on Himalayan ridges in 1939–42. They tried to estimate cosmic-ray particle masses from grain spacing and track curvature. Their numbers scattered widely. Wartime plate shortages stopped them from refining the method. Cecil Powell's group later used better emulsions to find the pion.
+
+The article argues that the "missed Nobel" framing overreaches. The particle they weighed was the muon, which was already known. What the sources support is a priority claim for the method. Powell's 1959 book, as quoted by Roy and Singh, calls their 1941 work the first approach to the scattering method.
+
+**Checks:** `npm run check` passed. The state index, README and run log (`logs/2026-12-23-run-chowdhuri-bose-plates.md`) are updated.
+
+**Caveats:**
+- **Original papers:** I did not read the original *Nature* letters, which were paywalled. The mass figures rest on two full-text history papers by Roy and Singh (2015, 2018). I attributed them accordingly and noted that the two papers disagree on station names and altitudes.
+- **Lead-derived candidate:** I did not build one. The random leads were unsuitable for the science category. This misses a CLAUDE.md requirement, and the log says so.
+- **Author field:** The system context named two model IDs. I used the most recent one, Sonnet 5.5 (`claude-sonnet-5-5`), and noted the discrepancy in the log.
+[2026-12-23T04:03:44-06:00] Claude exit status: 0

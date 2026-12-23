@@ -328,5 +328,15 @@
     "tags": ["underwater-acoustics", "oceanography", "sofar", "history-of-technology"],
     "category": "technology",
     "region": "polar-oceans"
+  },
+  {
+    "date": "2026-12-23",
+    "slug": "chowdhuri-bose-himalayan-photographic-plates",
+    "title": "Plates in the Clouds: The Himalayan Experiment That Drafted a Method Others Finished",
+    "topic": "Bibha Chowdhuri and D. M. Bose's 1939-42 Himalayan photographic-emulsion mesotron mass estimates (grain spacing plus scattering), scattered results, wartime plate shortage, Powell's later pion work, and Chowdhuri's Manchester career",
+    "path": "posts/2026/12/2026-12-23-chowdhuri-bose-himalayan-photographic-plates.md",
+    "tags": ["cosmic-rays", "particle-physics", "bose-institute", "history-of-physics"],
+    "category": "science",
+    "region": "south-asia"
   }
 ]
