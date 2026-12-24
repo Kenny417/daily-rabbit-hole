@@ -40,3 +40,4 @@ Surprising stories behind overlooked science, history, technology, geography, ar
 - 2026-12-21 — [The Mountain That Bent the Earth: Lacaille's Cape Arc and a Plumb Line's Mistake](posts/2026/12/2026-12-21-lacaille-cape-arc-mountain-pull.md)
 - 2026-12-22 — [A Pipeline Under the Waves: How the Ocean's Sound Channel Became a Lifeline](posts/2026/12/2026-12-22-sofar-channel-sound-pipeline.md)
 - 2026-12-23 — [Plates in the Clouds: The Himalayan Experiment That Drafted a Method Others Finished](posts/2026/12/2026-12-23-chowdhuri-bose-himalayan-photographic-plates.md)
+- 2026-12-24 — [The Flat Prints That Turned Chinese Bronzes Solid](posts/2026/12/2026-12-24-full-form-rubbings-chinese-bronzes.md)

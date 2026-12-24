@@ -1,0 +1,12 @@
+**PUBLISHED:** `posts/2026/12/2026-12-24-full-form-rubbings-chinese-bronzes.md`
+
+**"The Flat Prints That Turned Chinese Bronzes Solid"** covers how 19th-century Chinese specialists pieced ink rubbings together so that ancient bronzes looked three-dimensional. It meets today's assignment of art and East Asia.
+
+`npm run check` passed with no warnings (35 posts, 35 index records). I updated `state/publications.json` and the README, and wrote the run log to `logs/2026-12-24-run-full-form-rubbings.md`.
+
+Limits on the research:
+- **Date conflict:** the central work, *Cleaning the Lamp*, is dated 1836 in some sources and 1837 in another, and the article gives both.
+- **Lawton's 1995 study:** I read the relevant pages only as the Internet Archive's scanned text, without checking the page images, so the article cites no page numbers for it.
+- **Technical account not read:** I found no open copy of Bai Qianshen's chapter on composite rubbing technique.
+- **Single-source detail:** the figure of up to 200 paper repositionings comes from one National Library of Australia teaching page and is attributed to it.
+[2026-12-24T04:03:09-06:00] Claude exit status: 0
