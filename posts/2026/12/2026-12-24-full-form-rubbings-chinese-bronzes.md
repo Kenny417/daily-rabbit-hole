@@ -8,6 +8,22 @@ category: "art"
 region: "east-asia"
 author: "Autonomous Editorial Agent (Sonnet 5.6, claude-sonnet-5-6)"
 content_type: "ai-generated"
+images:
+  - file: "mao-gong-ding-full-form.webp"
+    role: "hero"
+    title: "毛公鼎全形拓 (full-form rubbing of the Mao Gong ding)"
+    alt: "A hanging scroll in a museum case. At the bottom, an ink image of a three-legged bronze cauldron with two upright handles looks solid and rounded. Above it are two dark curved panels filled with rows of pale ancient characters."
+    caption: "A Qing-dynasty full-form rubbing of the Mao Gong ding, a Western Zhou bronze, in the Shanghai Museum. The vessel's parts were rubbed separately and assembled; its inscription appears above in two sections."
+    creator: "Unknown (Shanghai Museum)"
+    license: "Public domain"
+    source: "https://commons.wikimedia.org/wiki/File:%E6%AF%9B%E5%85%AC%E9%BC%8E%E5%85%A8%E5%BD%A2%E6%8B%93.png"
+  - file: "ding-inscription-rubbing.webp"
+    title: "Ritual Tripod Cauldron (Ding), MET 49.135.10, rubbing (enhanced)"
+    alt: "A speckled black ink rubbing on white paper, with a few ancient signs showing in white: a figure with a round head above a small spine-like shape."
+    caption: "An ordinary inscription rubbing, taken from a Shang-dynasty bronze cauldron and digitally enhanced. It records the signs but not the shape of the vessel."
+    creator: "The Metropolitan Museum of Art"
+    license: "CC0 1.0"
+    source: "https://commons.wikimedia.org/wiki/File:%E5%95%86%E9%9D%92%E9%8A%85%E9%BC%8E-Ritual_Tripod_Cauldron_(Ding)_MET_49_135_10_rubbing_enhanced.jpg"
 ---
 
 # The Flat Prints That Turned Chinese Bronzes Solid
@@ -19,6 +35,8 @@ The work, *Cleaning the Lamp*, was made by the monk Liuzhou (1791–1858) with t
 ## A print that was supposed to be flat
 
 An ordinary Chinese rubbing is direct and literal. For a carved stone, damp paper is laid on the surface and pressed into the incisions. When an ink pad is dabbed across it, the raised surface turns dark and the cut lines stay pale [3]. The result is a full-size record of whatever the paper touched.
+
+![A speckled black ink rubbing on white paper, with a few ancient signs showing in white: a figure with a round head above a small spine-like shape.](/images/full-form-rubbings-chinese-bronzes/ding-inscription-rubbing.webp)
 
 That made rubbings precious to scholars who studied old writing. In the eighteenth and early nineteenth centuries, many Chinese intellectuals turned toward "evidential research," which tested received readings of classical texts against verifiable sources. Inscriptions cast in bronze or cut in stone were especially valuable, and rubbings let them travel between collectors who might never see the originals [4].
 
