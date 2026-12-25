@@ -1,0 +1,12 @@
+**PUBLISHED**: [posts/2026/12/2026-12-25-meadi-solar-pump-1913.md](posts/2026/12/2026-12-25-meadi-solar-pump-1913.md), "Five Troughs on the Nile: The Sun-Powered Pumping Plant Tested at Meadi in 1913".
+
+It covers the mirrored-trough solar plant south of Cairo (technology, North Africa and Middle East, matching today's seed). The index, README and [run log](logs/2026-12-25-run-meadi-solar.md) are updated, and `npm run check` passed with 0 warnings.
+
+Things worth knowing about the evidence:
+- **A figure that doesn't add up:** the 1915 Smithsonian report prints a best output of 55.5 horsepower, but its own numbers (1,442 ÷ 22) give about 65. I confirmed the printed figures against the page scan, and the article points out the gap.
+- **Not an independent test:** the engineer who ran the trials was a consultant to the company that built the plant. The article says so.
+- **Weak spot:** the account of how the plant ended rests on newspaper coverage from 2008–2009. I found no record from the time.
+- **Left out:** a reported offer of 30,000 acres in Sudan and claims that the plant was scrapped, because the support was too thin.
+
+One command (an `awk` search for page numbers) needed approval and was automatically denied. I didn't retry it, and found the pages with the permitted PDF tools.
+[2026-12-25T04:04:29-06:00] Claude exit status: 0

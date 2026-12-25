@@ -348,5 +348,15 @@
     "tags": ["ink-rubbing", "chinese-art", "antiquarianism"],
     "category": "art",
     "region": "east-asia"
+  },
+  {
+    "date": "2026-12-25",
+    "slug": "meadi-solar-pump-1913",
+    "title": "Five Troughs on the Nile: The Sun-Powered Pumping Plant Tested at Meadi in 1913",
+    "topic": "Shuman-Boys solar irrigation plant at Meadi (Maadi), Egypt, 1912-1914: parabolic troughs, Ackermann's 1913 trials, coal-price economics, wartime end",
+    "path": "posts/2026/12/2026-12-25-meadi-solar-pump-1913.md",
+    "tags": ["solar-power", "egypt", "irrigation", "history-of-technology"],
+    "category": "technology",
+    "region": "north-africa-middle-east"
   }
 ]
