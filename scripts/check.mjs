@@ -5,6 +5,7 @@ import { readFile, readdir } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import YAML from 'yaml';
+import { imageErrors, imagePath, webpSize } from './images.mjs';
 import { CATEGORIES, REGIONS } from './taxonomy.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -32,6 +33,7 @@ async function walk(dir) {
 
 const posts = new Map(); // path -> front matter
 const slugs = new Map(); // slug -> path
+const usedImages = new Set(); // images/<slug>/<file>
 for (const file of (await walk(path.join(ROOT, 'posts'))).sort()) {
   const where = rel(file);
   if (!file.endsWith('.md')) {
@@ -82,6 +84,16 @@ for (const file of (await walk(path.join(ROOT, 'posts'))).sort()) {
   const h1s = body.split('\n').filter((l) => /^# \S/.test(l)).length;
   if (h1s !== 1) err(where, `body must have exactly one H1 heading (found ${h1s})`);
   checkSources(where, body, fm.date);
+
+  const imageProblems = imageErrors(fm, body);
+  for (const e of imageProblems) err(where, e);
+  if (!imageProblems.length) {
+    for (const img of fm.images ?? []) {
+      const file = imagePath(fm.slug, img.file).slice(1);
+      usedImages.add(file);
+      await webpSize(path.join(ROOT, file)).catch((e) => err(where, `${file}: ${e.code === 'ENOENT' ? 'file not found' : e.message}`));
+    }
+  }
 }
 
 // build.mjs links "[N]" markers to the Nth item of the numbered list under
@@ -180,6 +192,11 @@ if (readme === null) {
 
 for (const f of await walk(path.join(ROOT, 'state'))) {
   if (rel(f) !== indexPath) err(rel(f), 'unexpected file in state/ (leftover temporary file?)');
+}
+
+// Only a warning: the job can't delete files, and build.mjs ignores these.
+for (const f of await walk(path.join(ROOT, 'images'))) {
+  if (!usedImages.has(rel(f))) warn(rel(f), 'image is not used by any article');
 }
 
 // ---------- report ----------

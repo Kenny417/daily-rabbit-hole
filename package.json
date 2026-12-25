@@ -7,13 +7,16 @@
     "seed": "node scripts/seed.mjs",
     "check": "node scripts/check.mjs",
     "fetch-source": "node scripts/fetch-source.mjs",
+    "add-image": "node scripts/add-image.mjs",
+    "test": "node --test",
     "preview": "npm run build && python3 -m http.server 8788 -d dist"
   },
   "engines": {
-    "node": ">=20"
+    "node": ">=20.9"
   },
   "dependencies": {
     "marked": "^18.4.0",
+    "sharp": "^0.35.6",
     "yaml": "^2.9.1"
   }
 }
