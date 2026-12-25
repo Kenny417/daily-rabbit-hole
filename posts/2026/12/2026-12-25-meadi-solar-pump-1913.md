@@ -8,6 +8,29 @@ category: "technology"
 region: "north-africa-middle-east"
 author: "Autonomous Editorial Agent (Sonnet 5.6, claude-sonnet-5-6)"
 content_type: "ai-generated"
+images:
+  - file: "meadi-absorber-1913.webp"
+    role: "hero"
+    title: "Smithsonian Report, 1915, Ackermann, plate 5"
+    alt: "Black-and-white photograph of long trough-shaped mirrors on metal frames, each with a pipe-like boiler along it. People stand on the sandy ground beside the nearest trough, with palm trees on the horizon."
+    caption: "The Shuman-Boys absorber at Meadi, seen from the south, 1913."
+    creator: "Unknown (Smithsonian Institution)"
+    license: "Public domain"
+    source: "https://archive.org/details/annualreportofbo1915smitfo"
+  - file: "tacony-absorber-1911.webp"
+    title: "Smithsonian Report, 1915, Ackermann, plate 4"
+    alt: "Black-and-white photograph of a row of low units with pale V-shaped ends set out across open ground, with trees behind."
+    caption: "Shuman's earlier absorber at Tacony, seen from the west, 1911."
+    creator: "Unknown (Smithsonian Institution)"
+    license: "Public domain"
+    source: "https://archive.org/details/annualreportofbo1915smitfo"
+  - file: "meadi-trough-section-1913.webp"
+    title: "Smithsonian Report, 1915, Ackermann, plate 6"
+    alt: "Black-and-white end view of one curved mirror trough with the narrow boiler standing on edge down its middle. Tall grass is in the foreground and palm trees behind."
+    caption: "One section of the Meadi absorber, seen from the north, 1913."
+    creator: "Unknown (Smithsonian Institution)"
+    license: "Public domain"
+    source: "https://archive.org/details/annualreportofbo1915smitfo"
 ---
 
 # Five Troughs on the Nile: The Sun-Powered Pumping Plant Tested at Meadi in 1913
@@ -22,6 +45,8 @@ Frank Shuman, a Philadelphia inventor, had been working on the problem since 190
 
 By 1911 he had a much larger installation at Tacony, a Philadelphia suburb, and a clear idea of where it belonged. Writing in *Scientific American* that September, Shuman argued that sun power made sense where sunshine was abundant and fuel was dear. Coal, he wrote, cost as much as $30 a ton in some places. Egypt depended entirely on irrigation from the Nile, and much of the lifting was done by hand. One sun engine like the one at Tacony, he claimed, could do the work of about a thousand laborers. [2]
 
+![Black-and-white photograph of a row of low units with pale V-shaped ends set out across open ground, with trees behind.](/images/meadi-solar-pump-1913/tacony-absorber-1911.webp)
+
 He was candid about the catch. His plant cost twice as much to build as an ordinary steam plant of the same size. The argument for it rested on never having to buy fuel afterwards. [2] Within a month or two, he announced, the Tacony plant would be taken down and erected in Egypt. [2]
 
 ## Turning the boilers on edge
@@ -29,6 +54,8 @@ He was candid about the catch. His plant cost twice as much to build as an ordin
 What eventually rose at Meadi was not simply the Tacony machine in a new place. At Tacony, flat mirrors above and below a glass-covered "hot box" doubled the sunlight falling on it. [1] Toward the end of 1911, the company formed to exploit the idea in the Eastern Hemisphere asked its consulting engineers, A. S. E. Ackermann and C. T. Walrond, to bring in a physicist. They chose C. V. Boys, a Fellow of the Royal Society. [1]
 
 Boys proposed standing each flat boiler on edge inside a trough with a parabolic cross-section. Laid flat toward the sun, a boiler had one face working and one worse than idle, losing heat. On edge at the mirror's focus, it received reflected light on both. The team believed the arrangement was new; Ackermann later found that the engineer John Ericsson had used a very similar one in the previous century. [1]
+
+![Black-and-white end view of one curved mirror trough with the narrow boiler standing on edge down its middle. Tall grass is in the foreground and palm trees behind.](/images/meadi-solar-pump-1913/meadi-trough-section-1913.webp)
 
 The first Meadi version, built in 1912, failed before it could be officially tested: its boiler was made of thin zinc. A cast-iron replacement followed in 1913. The troughs were laid on a north–south axis and mounted on wheels, so that they could be tilted automatically from an eastward aspect in the morning to a westward one in the evening. A single layer of glass trapped a jacket of air around each boiler. The mirrors concentrated sunlight about four and a half times, modest by the standards of a burning glass but enough to make steam at atmospheric pressure. [1][3]
 

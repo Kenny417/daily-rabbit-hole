@@ -5,9 +5,11 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { marked } from 'marked';
 import YAML from 'yaml';
+import { figureHtml, imageErrors, imagePath, soleImage, webpSize } from './images.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const POSTS_DIR = path.join(ROOT, 'posts');
+const IMAGES_DIR = path.join(ROOT, 'images');
 const SITE_DIR = path.join(ROOT, 'site');
 const OUT = path.join(ROOT, 'dist');
 
@@ -67,7 +69,12 @@ function isSafeUrl(href) {
 }
 const titleAttr = (title) => (title ? ` title="${esc(title)}"` : '');
 
+// Marks where a declared image goes. Raw HTML in posts is escaped, so a post
+// can't produce this comment itself.
+const figureMark = (i) => `<!--figure:${i}-->`;
+
 marked.use({
+  extensions: [{ name: 'figure', renderer: (token) => figureMark(token.index) }],
   renderer: {
     html: ({ text }) => esc(text),
     link(token) {
@@ -84,7 +91,7 @@ marked.use({
 
 // ---------- parsing ----------
 
-function parsePost(file, text) {
+async function parsePost(file, text) {
   const m = text.match(/^---\r?\n([\s\S]*?)\r?\n---\r?\n?([\s\S]*)$/);
   if (!m) throw new Error(`${file}: missing YAML front matter`);
   const meta = YAML.parse(m[1]) ?? {};
@@ -98,14 +105,31 @@ function parsePost(file, text) {
   // The page template renders the title, so drop the article's own H1.
   const h1 = tokens.findIndex((t) => t.type === 'heading' && t.depth === 1);
   if (h1 !== -1) tokens.splice(h1, 1);
-  const html = linkCitations(marked.parser(tokens));
+
+  const problems = imageErrors(meta, m[2]);
+  if (problems.length) throw new Error(`${file}: ${problems.join('; ')}`);
+  const slug = String(meta.slug);
+  const images = await Promise.all((meta.images ?? []).map(async (img) => {
+    const size = await webpSize(path.join(IMAGES_DIR, slug, img.file)).catch((e) => {
+      throw new Error(`${file}: image ${img.file}: ${e.message}`);
+    });
+    return { ...img, ...size, path: imagePath(slug, img.file), html: figureHtml(slug, img, size) };
+  }));
+  for (const [i, token] of tokens.entries()) {
+    const image = soleImage(token);
+    if (image) tokens[i] = { type: 'figure', raw: token.raw, index: images.findIndex((img) => img.path === image.href) };
+  }
+  // Figures go in after citations are linked, so a "[3]" in an image title stays text.
+  const html = linkCitations(marked.parser(tokens)).replace(/<!--figure:(\d+)-->/g, (_, i) => images[i].html);
   const words = m[2].split(/\s+/).filter(Boolean).length;
 
   return {
     file: path.relative(ROOT, file),
     title: String(meta.title),
     date,
-    slug: String(meta.slug),
+    slug,
+    images,
+    hero: images.find((img) => img.role === 'hero'),
     description: meta.description ? String(meta.description) : '',
     tags: Array.isArray(meta.tags) ? meta.tags.map(String) : [],
     category: meta.category ? String(meta.category) : '',
@@ -187,9 +211,18 @@ const THEME_SCRIPT = `<script>
 })();
 </script>`;
 
-function layout({ title, description = SITE.tagline, path: pagePath = '/', body }) {
+function layout({ title, description = SITE.tagline, path: pagePath = '/', image, body }) {
   const pageTitle = title ? `${title} · ${SITE.title}` : SITE.title;
   const canonical = SITE.url ? `<link rel="canonical" href="${esc(SITE.url + pagePath)}">` : '';
+  // Social previews need absolute URLs.
+  const preview = image && SITE.url
+    ? `<meta property="og:image" content="${esc(SITE.url + image.path)}">
+<meta property="og:image:width" content="${image.width}">
+<meta property="og:image:height" content="${image.height}">
+<meta property="og:image:alt" content="${esc(image.alt)}">
+<meta name="twitter:card" content="summary_large_image">
+`
+    : '';
   return `<!doctype html>
 <html lang="en">
 <head>
@@ -200,7 +233,7 @@ ${THEME_HEAD_SCRIPT}
 <meta name="description" content="${esc(description)}">
 <meta property="og:title" content="${esc(title || SITE.title)}">
 <meta property="og:description" content="${esc(description)}">
-${canonical}
+${preview}${canonical}
 <link rel="alternate" type="application/rss+xml" title="${esc(SITE.title)}" href="/feed.xml">
 <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
 <link rel="icon" href="/icon-192.png" type="image/png" sizes="192x192">
@@ -247,6 +280,7 @@ const postPage = (p, prev, next) =>
     title: p.title,
     description: p.description,
     path: `/posts/${p.slug}/`,
+    image: p.hero,
     body: `<article class="post">
   <header class="post-head">
     <p class="kicker">${p.category ? `<span>${esc(tagLabel(p.category))}</span> · ` : ''}<time datetime="${p.date}">${formatDate(p.date)}</time> · ${p.minutes} min read</p>
@@ -254,7 +288,7 @@ const postPage = (p, prev, next) =>
     ${p.description ? `<p class="dek">${esc(p.description)}</p>` : ''}
     <p class="byline">By <span class="author">${esc(p.author)}</span></p>
     ${tagList(p.tags)}
-  </header>
+  </header>${p.hero ? `\n${p.hero.html}` : ''}
   <div class="prose">
 ${p.html}
   </div>
@@ -393,6 +427,15 @@ ${posts.map(card).join('\n')}
 </ol>`,
   }),
 );
+
+// Declared article images only; anything else under images/ stays unpublished.
+for (const p of posts) {
+  for (const img of p.images) {
+    const to = path.join(OUT, img.path);
+    await mkdir(path.dirname(to), { recursive: true });
+    await copyFile(path.join(IMAGES_DIR, p.slug, img.file), to);
+  }
+}
 
 // Article pages (prev = older, next = newer)
 for (const [i, p] of posts.entries()) {

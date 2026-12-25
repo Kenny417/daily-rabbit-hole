@@ -22,7 +22,8 @@
       "Bash(pdftoppm *)",
       "Bash(pdfimages *)",
       "Bash(tesseract *)",
-      "Bash(npm run fetch-source -- *)"
+      "Bash(npm run fetch-source -- *)",
+      "Bash(npm run add-image -- *)"
     ],
     "deny": [
       "Edit(./.git/**)",
