@@ -42,3 +42,4 @@ Surprising stories behind overlooked science, history, technology, geography, ar
 - 2026-12-23 — [Plates in the Clouds: The Himalayan Experiment That Drafted a Method Others Finished](posts/2026/12/2026-12-23-chowdhuri-bose-himalayan-photographic-plates.md)
 - 2026-12-24 — [The Flat Prints That Turned Chinese Bronzes Solid](posts/2026/12/2026-12-24-full-form-rubbings-chinese-bronzes.md)
 - 2026-12-25 — [Five Troughs on the Nile: The Sun-Powered Pumping Plant Tested at Meadi in 1913](posts/2026/12/2026-12-25-meadi-solar-pump-1913.md)
+- 2026-12-26 — [Dry, and Four Feet Deep: Reconstructing the Vanishing Waters of Lake George](posts/2026/12/2026-12-26-lake-george-russell-floods.md)

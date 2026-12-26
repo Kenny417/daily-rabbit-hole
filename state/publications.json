@@ -358,5 +358,15 @@
     "tags": ["solar-power", "egypt", "irrigation", "history-of-technology"],
     "category": "technology",
     "region": "north-africa-middle-east"
+  },
+  {
+    "date": "2026-12-26",
+    "slug": "lake-george-russell-floods",
+    "title": "Dry, and Four Feet Deep: Reconstructing the Vanishing Waters of Lake George",
+    "topic": "Lake George (NSW) closed-basin lake: H. C. Russell's 1886 reconstruction of water levels from surveys, soundings, dead trees and contradictory eyewitness accounts",
+    "path": "posts/2026/12/2026-12-26-lake-george-russell-floods.md",
+    "tags": ["lake-george", "hydrology", "climate-history", "new-south-wales"],
+    "category": "geography",
+    "region": "oceania-pacific"
   }
 ]

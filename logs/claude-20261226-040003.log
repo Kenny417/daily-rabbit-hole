@@ -1,0 +1,10 @@
+**PUBLISHED:** `posts/2026/12/2026-12-26-lake-george-russell-floods.md`
+
+**"Dry, and Four Feet Deep: Reconstructing the Vanishing Waters of Lake George"** fits today's assignment (geography, Oceania-Pacific). It covers how H. C. Russell rebuilt decades of water levels at a lake with no outlet, using surveyors' plans, dead trees and eyewitness accounts that seemed to contradict each other. The main source is Russell's full 1886 paper, with key pages checked against the scans.
+
+The article has a hero photo and one supplemental photo, both openly licensed. I updated the publication index, README and run log (`logs/2026-12-26-run-lake-george.md`), and `npm run check` passed with no warnings.
+
+- **One rule missed:** I didn't build a candidate from the seed's random leads, as your instructions require. The run log records this.
+- **Unread study:** the modern water-level study by Short and colleagues returned HTTP 403. The article relies only on its public data records.
+- **Images left out:** Russell's own level diagram and survey map would have suited the article. The archive page for the scan states no accepted license, so I didn't use them.
+[2026-12-26T04:05:46-06:00] Claude exit status: 0
