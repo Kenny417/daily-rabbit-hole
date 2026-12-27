@@ -1,0 +1,12 @@
+**PUBLISHED:** `posts/2026/12/2026-12-27-shakespear-portable-rope-bridge.md`
+
+**"The Postmaster's Bridge: A Ship's Rigging Against the Bengal Monsoon"** is today's article, in the assigned category (engineering) and region (South Asia). It covers Colin Shakespear, Bengal's postmaster-general, who in 1823 built a portable suspension bridge of coconut-fibre rope to get the mail across a flooding torrent. It draws on the original 1820s account and Bishop Heber's journal, with a public-domain engraving of the design as the hero image.
+
+I updated the publication index and README, and wrote the run log at `logs/2026-12-27-run-shakespear-rope-bridge.md`. `npm run check` passed with no warnings.
+
+Points to be aware of:
+- **Lead requirement:** the topic came from a very loose word association with the "Chains of Love" lead (a dating show). Nothing from that page was used, so the lead did little real work.
+- **Conflicting accounts:** the sources name different patrons for the larger Karamnasa river bridge and give different spans. None of the sources I read confirms seeing it in place over the river, and the article says so.
+- **Single source:** Shakespear's special post as superintendent of the rope bridges rests on one 1923 journal account, and the article attributes it.
+- **Blocked command:** permissions denied an `awk` command I tried for locating pages in the scan. I didn't retry it and found the pages by reading the PDF directly.
+[2026-12-27T04:04:59-06:00] Claude exit status: 0

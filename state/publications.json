@@ -368,5 +368,15 @@
     "tags": ["lake-george", "hydrology", "climate-history", "new-south-wales"],
     "category": "geography",
     "region": "oceania-pacific"
+  },
+  {
+    "date": "2026-12-27",
+    "slug": "shakespear-portable-rope-bridge",
+    "title": "The Postmaster's Bridge: A Ship's Rigging Against the Bengal Monsoon",
+    "topic": "Colin Shakespear's portable tarred-coir suspension bridge (1822-23): Calcutta Esplanade trial, Berai nullah mail crossing, Karamnasa commission, Superintendent General of Shakespearian Rope Bridges post",
+    "path": "posts/2026/12/2026-12-27-shakespear-portable-rope-bridge.md",
+    "tags": ["suspension-bridges", "bengal", "coir", "postal-history"],
+    "category": "engineering",
+    "region": "south-asia"
   }
 ]
