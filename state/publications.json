@@ -378,5 +378,15 @@
     "tags": ["suspension-bridges", "bengal", "coir", "postal-history"],
     "category": "engineering",
     "region": "south-asia"
+  },
+  {
+    "date": "2026-12-28",
+    "slug": "hawaiian-kapa-watermarks",
+    "title": "Drawn by the Mallet: The Hidden Patterns of Hawaiian Barkcloth",
+    "topic": "Hawaiian kapa 'watermarks': carved iʻe kuku beater faces that leave patterns in barkcloth, the Pelekunu kapa dress, early European comparisons to muslin and dimity, decline and revival",
+    "path": "posts/2026/12/2026-12-28-hawaiian-kapa-watermarks.md",
+    "tags": ["kapa", "hawaii", "barkcloth", "textile-art"],
+    "category": "art",
+    "region": "oceania-pacific"
   }
 ]

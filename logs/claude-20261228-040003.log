@@ -1,0 +1,9 @@
+**PUBLISHED:** `posts/2026/12/2026-12-28-hawaiian-kapa-watermarks.md`, "Drawn by the Mallet: The Hidden Patterns of Hawaiian Barkcloth" (art, Oceania-Pacific).
+
+The article is about the designs Hawaiian makers carved into their barkcloth beaters, which left patterns in the cloth that can show when it is held to the light. It has two CC0 images of beaters. I updated the publication index, the README and the run log, and `npm run check` passed with no warnings.
+
+- **Main gap:** I couldn't read William Brigham's 1911 study, the key early work on kapa. The university repository showed a browser check and the Biodiversity Heritage Library returned a 403. The beater terms from it are cited through a 1921 museum journal article.
+- **Reliance on one source:** much of the article rests on selected sections of Sarah Kuaiwa's 2024 doctoral thesis. William Ellis's account and museum records support the descriptions of the beaters and cloth.
+- **Date conflict:** the thesis dates the dress in the opening to the early 1800s, but the accession card it quotes has the maker's daughter sewing it, with it worn in 1886. The article follows the card and gives no date for the dress.
+- **Blocked command:** an `awk` command to view a few lines of the thesis needed approval and was denied. I didn't retry it, and read the lines with the Read tool instead.
+[2026-12-28T04:03:49-06:00] Claude exit status: 0
