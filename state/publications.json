@@ -388,5 +388,15 @@
     "tags": ["kapa", "hawaii", "barkcloth", "textile-art"],
     "category": "art",
     "region": "oceania-pacific"
+  },
+  {
+    "date": "2026-12-29",
+    "slug": "kotla-pillar-two-accounts",
+    "title": "Ten Wheels or Forty-Two? How a Sultan Moved an Ancient Pillar to Delhi",
+    "topic": "Firoz Shah Tughlaq's removal of the Topra Ashokan pillar to Delhi (1367): conflicting engineering accounts in Afif's Tarikh-i Firoz Shahi and the Sirat-i Firuz Shahi; Prinsep's 1837 reading of the inscription",
+    "path": "posts/2026/12/2026-12-29-kotla-pillar-two-accounts.md",
+    "tags": ["ashoka", "delhi-sultanate", "history-of-engineering", "manuscripts"],
+    "category": "history",
+    "region": "south-asia"
   }
 ]

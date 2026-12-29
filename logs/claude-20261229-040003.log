@@ -1,0 +1,10 @@
+**PUBLISHED:** `posts/2026/12/2026-12-29-kotla-pillar-two-accounts.md`, "Ten Wheels or Forty-Two? How a Sultan Moved an Ancient Pillar to Delhi" (history, South Asia).
+
+The article covers how Firoz Shah Tughlaq moved an Ashokan column to Delhi, using two Persian accounts that disagree on the machinery. One gives the cart 42 wheels and lays the pillar down on a bed of silk cotton. The other, closer to a technical manual, gives it ten wheels and lowers the pillar onto a mud ramp with ropes. I updated the publication index and README, wrote the run log (`logs/2026-12-29-run-kotla-pillar.md`), and `npm run check` passed with no warnings.
+
+**Please check one image.** The manuscript painting of the move is listed on Wikimedia Commons as CC BY-SA 3.0, credited to the uploader, although it reproduces an old painting. The page also dates it to the 14th century, while the translated manuscript copy is from 1593–94, so my caption gives no date. If that licensing seems too thin, remove its front-matter entry and its line in the body.
+
+**Blocked commands:** two actions needed approval that nobody could give, and I didn't retry either:
+- **Page list for text recognition:** writing it into `.research-cache/` was denied, so I read the memoir's page images directly.
+- **Searching the image metadata:** a `grep` over the Commons results was denied, so I opened individual file pages instead.
+[2026-12-29T04:05:36-06:00] Claude exit status: 0
