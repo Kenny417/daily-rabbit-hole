@@ -1,0 +1,12 @@
+**PUBLISHED:** [A Clay Collar in a Tin Stove: How Kenya's Ceramic Jiko Caught On](posts/2026/12/2026-12-30-kenya-ceramic-jiko.md)
+
+The article matches today's seed, everyday objects from sub-Saharan Africa. It has six sources and one openly licensed photo of a Mombasa stove workshop (CC BY-SA 4.0). I updated the publication index and the README, and `npm run check` passed with no warnings.
+
+Things worth knowing:
+- **Conflicting fuel figures:** the main case study says daily charcoal use fell from 0.67 to 0.39 kg, then calls that more than 600 kg a year. The daily difference comes to only about 100 kg, and the article says so.
+- **Weak spot in sourcing:** that case study, by Daniel Kammen, carries much of the origin and production history. I read it through a tool that returns a processed version of the page, not the raw text.
+- **Left out:** claims that Indian railway builders introduced the original metal stove, and that Maxwell Kinyanjui designed the bell-bottomed shape. I couldn't open good enough sources for either.
+- **Lead-derived candidate:** Guido Goldman's ikat collection was only considered from background knowledge, not researched.
+
+The full candidate list, inaccessible sources and research counts are in the [run log](logs/2026-12-30-run-kenya-ceramic-jiko.md). I ran no Git commands.
+[2026-12-30T04:05:23-06:00] Claude exit status: 0

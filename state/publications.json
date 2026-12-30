@@ -398,5 +398,15 @@
     "tags": ["ashoka", "delhi-sultanate", "history-of-engineering", "manuscripts"],
     "category": "history",
     "region": "south-asia"
+  },
+  {
+    "date": "2026-12-30",
+    "slug": "kenya-ceramic-jiko",
+    "title": "A Clay Collar in a Tin Stove: How Kenya's Ceramic Jiko Caught On",
+    "topic": "Kenya Ceramic Jiko charcoal stove: ceramic liner added to the traditional metal jiko, Thai bucket stove model, early design flaws, artisan production and adoption, inconsistent fuel-saving figures, 2023 Kibera cooking tests",
+    "path": "posts/2026/12/2026-12-30-kenya-ceramic-jiko.md",
+    "tags": ["cookstoves", "kenya", "design", "charcoal"],
+    "category": "everyday-objects",
+    "region": "sub-saharan-africa"
   }
 ]
