@@ -408,5 +408,15 @@
     "tags": ["cookstoves", "kenya", "design", "charcoal"],
     "category": "everyday-objects",
     "region": "sub-saharan-africa"
+  },
+  {
+    "date": "2026-12-31",
+    "slug": "sinai-water-pipeline",
+    "title": "Strain Out the Snails: The Pipeline That Carried Nile Water Across Sinai",
+    "topic": "First World War British military water pipeline across Sinai (1916-17): Sweet Water Canal supply, bilharzia snail screens, rapid filtration and chlorination, siphons under the Suez Canal, 12-inch main laid by the Egyptian Labour Corps, Nile-water prophecy",
+    "path": "posts/2026/12/2026-12-31-sinai-water-pipeline.md",
+    "tags": ["military-engineering", "water-treatment", "first-world-war", "egypt"],
+    "category": "engineering",
+    "region": "north-africa-middle-east"
   }
 ]

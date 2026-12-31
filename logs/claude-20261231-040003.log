@@ -1,0 +1,12 @@
+**PUBLISHED:** `posts/2026/12/2026-12-31-sinai-water-pipeline.md`
+
+**"Strain Out the Snails: The Pipeline That Carried Nile Water Across Sinai"** covers how British-led forces in 1916–17 took water from a polluted Nile-fed canal and filtered out the snails that carry bilharzia. They then sent it under the Suez Canal and pumped it across the desert toward Palestine. It fits today's assigned category (engineering) and region (North Africa and Middle East).
+
+The main sources are General Murray's despatches, a 1921 paper by an officer who had been in charge of water supplies, Wavell's campaign history and a soldier's memoir. The publication index and README are updated, and `npm run check` passed with no warnings.
+
+- **No hero image:** the two public-domain Australian War Memorial photos are only 640 px wide, below the 800 px minimum. I placed both in the body instead.
+- **Open points:** the sources differ on the intended daily capacity and on the wording of the Nile-water prophecy, and the article says so. I didn't consult the official war history or a Royal Engineers technical report.
+- **Lead connection:** the topic grew out of a random lead about a surgeon who served in Egypt and Palestine. The link is loose, since that page doesn't mention the pipeline.
+
+The run log is at `logs/2026-12-31-run-sinai-water-pipeline.md`.
+[2026-12-31T04:05:03-06:00] Claude exit status: 0
