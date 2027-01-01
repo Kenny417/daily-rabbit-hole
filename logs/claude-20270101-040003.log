@@ -1,0 +1,14 @@
+**PUBLISHED:** `posts/2027/01/2027-01-01-orelhao-acoustic-egg.md`
+
+**"Aimed to Miss the Ear: The Acoustics of Brazil's Egg-Shaped Phone Hood"** is about the *orelhão*, Brazil's egg-shaped payphone hood. It fits the assigned category (everyday objects) and region (Latin America and the Caribbean). The architect's handwritten design memorial says noise entering the shell is sent to a focus away from the caller's ear.
+
+I updated the publication index and README, added a CC BY 4.0 hero photo and wrote the run log. `npm run check` passed with no errors or warnings.
+
+Limits on the evidence:
+- **Acoustics:** I found no independent measurement of the hood, so the article presents the focus as the designer's explanation.
+- **A discrepancy:** the handwritten page gives the hood's noise range as 70–90 decibels, but the website's typed copy says 40–90. The article follows the handwriting and mentions the difference.
+- **Sources:** much of the history, including the 1970s and 1980s press extracts, comes from a site devoted to the designer. I didn't see the original newspapers or magazine.
+- **Payphone numbers:** the latest count I used is from January 2026.
+
+One shell command, a `grep` to pull text out of a downloaded web page, was denied because it needed approval. I didn't retry it and read the file with the Read tool instead.
+[2027-01-01T04:05:03-06:00] Claude exit status: 0

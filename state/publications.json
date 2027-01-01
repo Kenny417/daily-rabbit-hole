@@ -418,5 +418,15 @@
     "tags": ["military-engineering", "water-treatment", "first-world-war", "egypt"],
     "category": "engineering",
     "region": "north-africa-middle-east"
+  },
+  {
+    "date": "2027-01-01",
+    "slug": "orelhao-acoustic-egg",
+    "title": "Aimed to Miss the Ear: The Acoustics of Brazil's Egg-Shaped Phone Hood",
+    "topic": "Brazil's orelhão public-phone hood (Chu Ming Silveira, CTB, 1970-72): egg shape, handwritten design memorial, acoustic focus placed away from the caller's ear, decibel ranges, vandalism, network decline to 2028",
+    "path": "posts/2027/01/2027-01-01-orelhao-acoustic-egg.md",
+    "tags": ["brazil", "design", "acoustics", "telephones"],
+    "category": "everyday-objects",
+    "region": "latin-america-caribbean"
   }
 ]
