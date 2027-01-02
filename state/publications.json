@@ -428,5 +428,15 @@
     "tags": ["brazil", "design", "acoustics", "telephones"],
     "category": "everyday-objects",
     "region": "latin-america-caribbean"
+  },
+  {
+    "date": "2027-01-02",
+    "slug": "dead-water-ekman",
+    "title": "The Waves Under the Fram: How Calm Water Can Seize a Ship",
+    "topic": "Dead water: Nansen's Fram slowed off Taimyr in 1893, Bjerknes's internal-wave explanation, Ekman's 1904 tank experiments and remedies, 2011 and 2020 re-studies of speed oscillations",
+    "path": "posts/2027/01/2027-01-02-dead-water-ekman.md",
+    "tags": ["oceanography", "arctic", "fluid-dynamics", "ships"],
+    "category": "science",
+    "region": "polar-oceans"
   }
 ]

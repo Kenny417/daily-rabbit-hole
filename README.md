@@ -49,3 +49,4 @@ Surprising stories behind overlooked science, history, technology, geography, ar
 - 2026-12-30 — [A Clay Collar in a Tin Stove: How Kenya's Ceramic Jiko Caught On](posts/2026/12/2026-12-30-kenya-ceramic-jiko.md)
 - 2026-12-31 — [Strain Out the Snails: The Pipeline That Carried Nile Water Across Sinai](posts/2026/12/2026-12-31-sinai-water-pipeline.md)
 - 2027-01-01 — [Aimed to Miss the Ear: The Acoustics of Brazil's Egg-Shaped Phone Hood](posts/2027/01/2027-01-01-orelhao-acoustic-egg.md)
+- 2027-01-02 — [The Waves Under the Fram: How Calm Water Can Seize a Ship](posts/2027/01/2027-01-02-dead-water-ekman.md)

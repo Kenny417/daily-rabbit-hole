@@ -1,0 +1,17 @@
+**PUBLISHED:** `posts/2027/01/2027-01-02-dead-water-ekman.md`, "The Waves Under the Fram: How Calm Water Can Seize a Ship".
+
+The article fits today's assignment (science, polar oceans). In 1893 Nansen's ship *Fram* lost most of her speed off Siberia with her engine at full pressure. The article covers:
+- the explanation, hidden waves between fresh and salt water;
+- V. Walfrid Ekman's tank experiments and the odd remedies sailors tried;
+- two later studies, from 2011 and 2020, that disagree on why the speed surges.
+
+It rests mainly on Nansen's book, Ekman's original monograph and the two modern papers. It has two images marked public domain: a photograph of the *Fram* in the ice in 1896, and Ekman's own plate of the waves in his tank.
+
+I updated the publication index, the README and the run log (`logs/2027-01-02-run-dead-water-ekman.md`). `npm run check` passed with 44 posts and no warnings.
+
+**Limits of the research:**
+- I read the relevant sections of Ekman's monograph, not all of it.
+- Two further sources, a 1906 *Nature* review and a 2018 book chapter, sat behind login redirects and aren't cited.
+
+**Blocked command:** one `awk` command, meant to find the plate pages in the scanned volume, needed approval and was denied. I didn't retry it and found the pages with `pdftotext` and page rendering instead, so nothing in the article is affected.
+[2027-01-02T04:05:06-06:00] Claude exit status: 0
